@@ -1,0 +1,1861 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HAPPY BIRTHDAY 24 • Devan Darren</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<style>
+:root{
+  --ink:#1b1226;
+  --night-top:#080d29;
+  --night-mid:#181c52;
+  --night-low:#3b276b;
+  --red:#e3242b;
+  --red-dk:#9e1116;
+  --gold:#ffd026;
+  --gold-soft:#fff3c4;
+  --cyan:#38e1ff;
+  --pink:#ff5c93;
+  --green:#1ed760;
+  --paper:#fffdf8;
+  --cream:#f7f1e3;
+  --f-display:'Bungee','Impact',sans-serif;
+  --f-body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{
+  margin:0;
+  font:600 15px/1.6 var(--f-body);
+  color:var(--ink);
+  background:radial-gradient(circle at 80% 10%, rgba(56,225,255,.18), transparent 40%),
+             radial-gradient(circle at 15% 25%, rgba(255,92,147,.16), transparent 45%),
+             linear-gradient(180deg,var(--night-top) 0%,var(--night-mid) 52%,var(--night-low) 100%);
+  background-attachment:fixed;
+  min-height:100dvh;
+  padding:max(10px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(26px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));
+  overflow-x:hidden;
+}
+[hidden]{display:none!important}
+.screen{max-width:460px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:11px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Tombol Utama */
+.btn{
+  font-family:var(--f-display);font-size:.9rem;letter-spacing:.04em;color:var(--ink);
+  background:var(--gold);border:3px solid var(--ink);border-radius:15px;
+  padding:.68em 1.15em;min-height:48px;box-shadow:0 5px 0 var(--ink);cursor:pointer;
+  transition:transform .08s,box-shadow .08s,background .15s;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+}
+.btn:hover{background:#ffe05c}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:#f23037}
+.btn.alt{background:var(--paper)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.link{
+  background:none;border:0;color:rgba(255,255,255,.88);font:700 .86rem var(--f-body);
+  text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 10px;
+}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* Toast Mini */
+.toast{
+  position:fixed;top:14px;left:50%;transform:translate(-50%,-18px);opacity:0;
+  background:var(--ink);color:var(--gold);border:2.5px solid var(--gold);border-radius:999px;
+  padding:8px 16px;font:700 .8rem var(--f-body);z-index:95;pointer-events:none;
+  box-shadow:0 6px 18px rgba(0,0,0,.45);transition:opacity .2s,transform .2s;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 1. HERO / SLIDE PERTAMA */
+.hero-h{margin:2px 0 0;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.pill-tag{
+  font-family:var(--f-display);background:var(--red);color:var(--gold);
+  border:2.5px solid var(--ink);border-radius:999px;padding:.28em .85em;
+  font-size:clamp(.66rem,2.9vw,.76rem);letter-spacing:.06em;box-shadow:0 3px 0 var(--ink);
+  display:inline-flex;align-items:center;gap:6px;max-width:100%;
+}
+.num-row{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;padding:2px 4px;max-width:100%}
+.checkered-flag-svg{width:38px;height:38px;flex:0 0 38px;filter:drop-shadow(0 3px 0 var(--ink))}
+.checkered-flag-svg.left{transform:rotate(-16deg)}
+.checkered-flag-svg.right{transform:scaleX(-1) rotate(-16deg)}
+.num{
+  font-family:var(--f-display);font-weight:400;font-size:clamp(4.4rem,21vw,6.8rem);line-height:.9;
+  color:var(--red);-webkit-text-stroke:.036em var(--ink);paint-order:stroke fill;
+  text-shadow:.04em .06em 0 var(--ink);
+}
+.mcqueen-badge{
+  background:var(--gold);color:var(--red);font-family:var(--f-display);
+  border:3px solid var(--ink);border-radius:14px;padding:5px 8px;
+  font-size:.66rem;line-height:1.1;box-shadow:0 3px 0 var(--ink);transform:rotate(6deg);
+}
+.name{
+  font-family:var(--f-display);font-weight:400;font-size:clamp(1.42rem,6.6vw,2.05rem);line-height:1.08;
+  color:#fff;text-shadow:0 4px 0 var(--ink);
+}
+
+/* Stage Mobil Merah #24 + Coco (Siam) & Belki (Hitam Mujaer) */
+.hero-stage{
+  position:relative;height:220px;border:3.5px solid var(--ink);border-radius:22px;overflow:hidden;
+  background:linear-gradient(180deg,#091036 0%,#1d256b 65%,#372a6b 100%);
+  box-shadow:0 6px 0 var(--ink);
+}
+.hero-stars{
+  position:absolute;inset:0 0 80px;
+  background-image:
+    radial-gradient(2px 2px at 12% 24%,#fff,transparent),
+    radial-gradient(2px 2px at 28% 14%,var(--gold),transparent),
+    radial-gradient(1.5px 1.5px at 46% 32%,#fff,transparent),
+    radial-gradient(2.5px 2.5px at 68% 18%,var(--cyan),transparent),
+    radial-gradient(2px 2px at 84% 28%,#fff,transparent),
+    radial-gradient(1.5px 1.5px at 92% 12%,var(--gold),transparent);
+}
+.hero-skyline{
+  position:absolute;left:0;right:0;bottom:56px;height:90px;opacity:.92;
+  background-repeat:repeat-x;background-position:bottom center;background-size:460px 90px;
+}
+.hero-road{
+  position:absolute;left:0;right:0;bottom:0;height:60px;background:#262335;
+  border-top:3.5px solid var(--ink);
+}
+.hero-road::after{
+  content:"";position:absolute;left:0;right:0;top:25px;height:6px;
+  background:repeating-linear-gradient(90deg,var(--gold) 0 36px,transparent 36px 72px);
+}
+.hero-curb{
+  position:absolute;left:0;right:0;bottom:56px;height:8px;
+  background:repeating-linear-gradient(90deg,var(--red) 0 24px,#fff 24px 48px);
+  border-top:2px solid var(--ink); 
+}
+/* Mobil Merah #24 */
+.hero-car{
+  position:absolute;left:50%;bottom:12px;transform:translateX(-50%);width:185px;cursor:pointer;z-index:3;
+}
+.hero-car svg{display:block;width:100%;height:auto;overflow:visible}
+.car-bob{animation:bob .48s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.wheel{animation:spin 1.1s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-2.5px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Wajah Besar Coco & Belki di Slide Pertama */
+.cat-face-badge{
+  position:absolute;bottom:50px;width:80px;cursor:pointer;
+  transition:transform .15s;z-index:4;
+}
+.cat-face-badge:hover{transform:scale(1.06) rotate(-3deg)}
+.cat-face-badge.coco{left:8px;animation:catFloat 2.2s ease-in-out infinite alternate}
+.cat-face-badge.belki{right:8px;animation:catFloat 2.2s ease-in-out infinite alternate-reverse}
+.cat-face-badge svg{display:block;width:100%;height:auto;filter:drop-shadow(0 5px 0 var(--ink))}
+.cat-tag{
+  display:block;text-align:center;margin:-4px auto 0;width:max-content;
+  background:var(--gold);color:var(--ink);font-family:var(--f-display);font-size:.66rem;
+  border:2px solid var(--ink);border-radius:999px;padding:1px 9px;box-shadow:0 2px 0 var(--ink);
+}
+.cat-tag.belki-tag{background:#322e42;color:#fff}
+@keyframes catFloat{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+
+.cars-prop{position:absolute;z-index:2;pointer-events:none;filter:drop-shadow(0 3px 0 var(--ink))}
+.cars-prop.cone-l{left:90px;bottom:48px;width:25px}
+.cars-prop.cone-r{right:90px;bottom:48px;width:25px}
+.cars-prop.tire-top{left:10px;top:18px;width:36px}
+.cars-prop.trophy-top{right:100px;top:16px;width:32px}
+.speed-95{
+  position:absolute;top:18px;right:10px;background:var(--red);color:var(--gold);
+  border:2.5px solid var(--ink);border-radius:10px;padding:2px 8px;font-family:var(--f-display);
+  font-size:.66rem;box-shadow:0 3px 0 var(--ink);z-index:3;
+}
+
+.lede-card{
+  background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:12px 14px;
+  text-align:center;font-size:.9rem;box-shadow:0 5px 0 var(--ink);
+}
+
+/* 2. KARTU SIM */
+.dl{
+  position:relative;background:var(--paper);border:3.5px solid var(--ink);border-radius:20px;overflow:hidden;
+  box-shadow:0 6px 0 var(--ink);
+}
+.dl-head{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  background:var(--red);color:#fff;padding:10px 12px;font-family:var(--f-display);
+  font-size:.76rem;letter-spacing:.04em;border-bottom:3px solid var(--ink);
+}
+.dl-head span:last-child{background:var(--gold);color:var(--ink);padding:2px 8px;border-radius:999px;border:2px solid var(--ink);font-size:.64rem;white-space:nowrap}
+.dl-body{display:flex;gap:10px;padding:12px;align-items:center}
+.photo{
+  flex:0 0 88px;height:88px;border:3px solid var(--ink);border-radius:14px;
+  background:linear-gradient(180deg,#1a235e,#3d2b73);display:grid;place-items:center;overflow:hidden;
+  box-shadow:0 3px 0 var(--ink);
+}
+.photo svg{width:82px;height:auto}
+.dl dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;min-width:0;flex:1}
+.dl dt{font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:#7a6885;font-weight:800}
+.dl dd{margin:0;font-family:var(--f-display);font-size:.84rem;line-height:1.15;overflow-wrap:anywhere}
+.sig-box{
+  position:relative;margin:0 12px 12px;border:2.5px dashed #8a7c96;border-radius:14px;
+  background:var(--cream);
+}
+.sig-box canvas{display:block;width:100%;height:112px;touch-action:none;cursor:crosshair}
+.sig-hint{
+  position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+  color:#8a7c96;font-size:.82rem;font-weight:700;text-align:center;padding:0 14px;
+}
+.sig-clear{
+  position:absolute;top:8px;right:8px;background:var(--paper);border:2px solid var(--ink);
+  border-radius:9px;padding:3px 9px;font-size:.7rem;font-weight:800;cursor:pointer;
+}
+.stamp{
+  position:absolute;right:12px;bottom:14px;transform:rotate(-11deg) scale(1.6);opacity:0;
+  font-family:var(--f-display);color:var(--red);border:3.5px solid var(--red);border-radius:12px;
+  padding:4px 10px;background:rgba(255,253,248,.96);pointer-events:none;
+  transition:opacity .2s,transform .25s cubic-bezier(.2,1.6,.4,1);font-size:.86rem;
+}
+.dl.signed .stamp{opacity:1;transform:rotate(-11deg) scale(1)}
+
+/* 3. LAYAR PERJALANAN GEMERLAP JAKARTA */
+.spotify-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#121212;color:#fff;border:3px solid var(--ink);border-radius:16px;
+  padding:8px 12px;box-shadow:0 4px 0 var(--ink);
+}
+.sp-disc{
+  width:34px;height:34px;border-radius:50%;background:var(--green);color:#121212;
+  display:grid;place-items:center;font-weight:900;flex:0 0 34px;border:2px solid #fff;
+}
+.sp-info{flex:1;min-width:0}
+.sp-lbl{display:block;font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;color:var(--green);font-weight:800}
+.sp-title{display:block;font-size:.82rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-btn{
+  background:var(--green);color:#0b1a10;font-family:var(--f-display);font-size:.7rem;
+  padding:7px 11px;border-radius:999px;text-decoration:none;border:2px solid var(--ink);
+  white-space:nowrap;flex:0 0 auto;
+}
+
+.hud{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  background:var(--paper);border:3px solid var(--ink);border-radius:14px;
+  padding:7px 12px;font-family:var(--f-display);font-size:.82rem;box-shadow:0 4px 0 var(--ink);
+}
+.hud-landmark{
+  font-family:var(--f-body);font-weight:800;font-size:.74rem;color:var(--red);
+  background:var(--gold-soft);border:2px solid var(--ink);border-radius:999px;padding:2px 9px;
+}
+
+.pov{
+  position:relative;height:clamp(285px,72vw,370px);border:3.5px solid var(--ink);border-radius:22px;
+  overflow:hidden;background:#080d29;box-shadow:0 6px 0 var(--ink);touch-action:none;user-select:none;
+}
+.pov canvas{display:block;width:100%;height:100%}
+.chip{
+  position:absolute;top:10px;left:10px;background:var(--gold);border:2.5px solid var(--ink);
+  border-radius:10px;padding:3px 9px;font-family:var(--f-display);font-size:.66rem;
+  box-shadow:0 3px 0 var(--ink);max-width:65%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.pov-tools{
+  position:absolute;top:10px;right:10px;display:flex;gap:6px;z-index:5;
+}
+.mini-btn{
+  background:var(--red);color:#fff;border:2.5px solid var(--ink);border-radius:10px;
+  padding:4px 9px;font-family:var(--f-display);font-size:.66rem;cursor:pointer;
+  box-shadow:0 3px 0 var(--ink);
+}
+.mini-btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+
+/* Wajah Besar Coco & Belki di Atas Dashboard Kokpit */
+.dash-cats{
+  position:absolute;bottom:22%;left:0;right:0;pointer-events:none;z-index:4;
+}
+.dash-cat-btn{
+  position:absolute;bottom:0;width:68px;background:none;border:0;padding:0;cursor:pointer;
+  pointer-events:auto;transition:transform .14s;
+}
+.dash-cat-btn:active{transform:scale(.92)}
+.dash-cat-btn.coco{left:8px}
+.dash-cat-btn.belki{right:8px}
+.dash-cat-btn svg{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 0 var(--ink))}
+
+/* Indikator 24 Pos */
+.dots-wrap{
+  background:rgba(255,253,248,.95);border:3px solid var(--ink);border-radius:18px;
+  padding:10px 12px;box-shadow:0 5px 0 var(--ink);
+}
+.dots-head{
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:7px;
+  font-size:.76rem;font-weight:800;color:#5b4a69;
+}
+.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.dot{
+  height:28px;border:2px solid var(--ink);border-radius:8px;background:#ebe4f2;
+  font:800 .72rem/1 var(--f-body);cursor:pointer;padding:0;color:var(--ink);
+  transition:transform .1s,background .15s;
+}
+.dot.done{background:var(--gold)}
+.dot.now{background:var(--red);color:#fff;transform:scale(1.06)}
+
+/* POP-UP MODAL UCAPAN DI SETIAP POS */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,13,41,.76);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:16px;z-index:80;
+  animation:fadeIn .18s ease-out;
+}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.popup-card{
+  width:min(440px,100%);max-height:84dvh;display:flex;flex-direction:column;
+  background:var(--paper);border:4px solid var(--ink);border-radius:24px;
+  box-shadow:0 10px 0 var(--ink);overflow:hidden;
+  animation:popUp .24s cubic-bezier(.2,1.4,.4,1);
+}
+@keyframes popUp{from{transform:translateY(22px) scale(.94);opacity:0}to{transform:none;opacity:1}}
+.popup-top{
+  background:linear-gradient(90deg,var(--red) 0%,#ff4757 100%);color:#fff;
+  padding:11px 16px;border-bottom:3.5px solid var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.popup-pos{
+  font-family:var(--f-display);font-size:.82rem;background:var(--gold);color:var(--ink);
+  border:2.5px solid var(--ink);border-radius:999px;padding:3px 11px;
+}
+.popup-cats{display:flex;align-items:center;gap:6px}
+.popup-cats svg{width:32px;height:auto}
+.popup-body{padding:16px 18px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.popup-loc{
+  display:inline-flex;align-items:center;gap:6px;width:max-content;
+  font-size:.74rem;font-weight:800;color:#6c587a;background:var(--cream);
+  border:2px solid var(--ink);border-radius:999px;padding:2px 10px;
+}
+.popup-body h2{margin:2px 0 0;font-family:var(--f-display);font-size:1.05rem;line-height:1.25;color:var(--red)}
+.popup-body p{margin:0;font-size:.94rem;line-height:1.68;color:#2c2038;white-space:pre-line}
+.popup-foot{
+  padding:12px 16px 14px;background:var(--cream);border-top:3px solid var(--ink);
+  display:flex;flex-direction:column;gap:8px;
+}
+
+/* SLIDE KUE BESAR 3 TINGKAT LIGHTNING MCQUEEN (TANPA DI DALAM KARTU) */
+.cake-stage{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:6px 0 2px;position:relative;
+}
+.cake-svg{
+  width:min(335px,90vw);height:auto;overflow:visible;
+  filter:drop-shadow(0 10px 0 rgba(27,18,38,.85));
+}
+.flame{
+  transform-box:fill-box;transform-origin:center bottom;
+  animation:flicker .28s ease-in-out infinite alternate;
+}
+.flame.out{animation:none;opacity:0;transform:scale(0);transition:opacity .25s,transform .25s}
+@keyframes flicker{
+  0%{transform:scale(1) rotate(-3deg)}
+  100%{transform:scale(1.12,1.22) rotate(3deg)}
+}
+.smoke-puff{opacity:0;pointer-events:none}
+.smoke-puff.rise{animation:smokeUp 1.5s ease-out forwards}
+@keyframes smokeUp{
+  0%{opacity:.9;transform:translateY(0) scale(.6)}
+  100%{opacity:0;transform:translateY(-42px) scale(1.7)}
+}
+.cake-wish-note{
+  text-align:center;color:#fff;font-size:.9rem;font-weight:700;
+  text-shadow:0 2px 0 var(--ink);margin:0;
+}
+
+/* TOMBOL MENGAMBANG KE KUE (KHUSUS SLIDE 2 / SIM) */
+.float-cake-btn{
+  position:fixed;right:14px;bottom:16px;z-index:75;
+  background:var(--red);color:var(--gold);font-family:var(--f-display);font-size:.76rem;
+  border:3px solid var(--ink);border-radius:999px;padding:10px 14px;
+  box-shadow:0 5px 0 var(--ink);cursor:pointer;
+  animation:floatBob 1.8s ease-in-out infinite alternate;
+}
+.float-cake-btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+@keyframes floatBob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+
+/* 4. UCAPAN TERAKHIR */
+.balloons{position:relative;height:66px;pointer-events:none}
+.balloon{
+  position:absolute;bottom:0;width:32px;height:40px;border-radius:50% 50% 50% 50%/44% 44% 56% 56%;
+  border:2.5px solid var(--ink);box-shadow:inset -5px -6px 0 rgba(0,0,0,.14);
+  animation:float 3.2s ease-in-out infinite;
+}
+.balloon::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:20px;background:#fff}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+
+.fin-card{
+  background:var(--paper);border:3.5px solid var(--ink);border-radius:22px;padding:18px;
+  box-shadow:0 6px 0 var(--ink);display:flex;flex-direction:column;gap:12px;
+}
+.fin-cats{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:nowrap}
+.fin-cats svg{width:64px;height:auto;flex:0 1 64px;filter:drop-shadow(0 4px 0 var(--ink))}
+.fin-cats svg.human-head{width:70px;flex:0 1 70px}
+.fin-cars-strip{display:flex;justify-content:center;align-items:center;gap:12px;padding:2px 0}
+.fin-cars-strip svg{width:30px;height:30px;filter:drop-shadow(0 2px 0 var(--ink))}
+.fin-card p{margin:0;font-size:.94rem;line-height:1.7;color:#271c33}
+.fin-sign{
+  align-self:flex-end;background:var(--gold);border:2.5px solid var(--ink);border-radius:999px;
+  padding:4px 14px;font-family:var(--f-display);font-size:.78rem;
+}
+
+/* SERTIFIKAT JUARA PISTON CUP #24 */
+.cert-card{
+  background:linear-gradient(180deg,#fffdf8 0%,#fff3c4 100%);
+  border:4px solid var(--ink);border-radius:22px;padding:16px;
+  box-shadow:0 6px 0 var(--ink);display:flex;flex-direction:column;align-items:center;
+  text-align:center;gap:8px;position:relative;overflow:hidden;
+}
+.cert-card::before{
+  content:"";position:absolute;inset:7px;border:2px dashed var(--red);border-radius:16px;pointer-events:none;
+}
+.cert-ribbon{
+  background:var(--red);color:var(--gold);font-family:var(--f-display);font-size:.72rem;
+  border:2.5px solid var(--ink);border-radius:999px;padding:4px 14px;box-shadow:0 3px 0 var(--ink);
+}
+.cert-trophy{width:54px;height:54px;filter:drop-shadow(0 4px 0 var(--ink))}
+.cert-sub{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6c587a}
+.cert-winner{
+  font-family:var(--f-display);font-size:1.38rem;line-height:1.1;color:var(--red);
+  text-shadow:0 2px 0 var(--ink);
+}
+.cert-desc{margin:0;font-size:.82rem;line-height:1.5;color:#2c2038;max-width:340px}
+.cert-date-pill{
+  background:var(--gold);border:2px solid var(--ink);border-radius:10px;
+  padding:3px 12px;font-family:var(--f-display);font-size:.68rem;
+}
+.cert-sigs{
+  width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px;
+  padding-top:8px;border-top:2px dashed rgba(27,18,38,.25);
+}
+.cert-sig-box{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cert-sig-art{height:28px;display:grid;place-items:center}
+.cert-sig-art svg{height:26px;width:auto}
+.cert-sig-name{font-family:var(--f-display);font-size:.68rem;color:var(--ink)}
+.cert-sig-role{font-size:.62rem;font-weight:700;color:#6c587a}
+
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+@media (prefers-reduced-motion:reduce){
+  .car-bob,.wheel,.balloon,.cat-face-badge,.float-cake-btn,.flame{animation:none}
+}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 1. PEMBUKAAN -->
+<section id="s-hero" class="screen" aria-labelledby="hero-t">
+  <h1 class="hero-h" id="hero-t">
+    <span class="pill-tag">🏁 RADIATOR SPRINGS EDITION • #24 🏁</span>
+    <span class="num-row">
+      <span class="flag-slot" data-side="left" aria-hidden="true"></span>
+      <span class="num" aria-label="ke-24">24</span>
+      <span class="mcqueen-badge">KACHOW!<br>SPEED #24</span>
+      <span class="flag-slot" data-side="right" aria-hidden="true"></span>
+    </span>
+    <span class="name">DEVAN DARREN</span>
+  </h1>
+
+  <div class="hero-stage" id="heroStage">
+    <div class="hero-stars"></div>
+    <div class="hero-skyline" id="heroSkyline"></div>
+    <div class="cars-prop tire-top" id="heroTireProp" aria-hidden="true"></div>
+    <div class="cars-prop trophy-top" id="heroTrophyProp" aria-hidden="true"></div>
+    <div class="speed-95">⚡ 95→24</div>
+
+    <!-- Wajah Besar Coco (Siam) & Belki (Hitam Mujaer) -->
+    <div class="cat-face-badge coco" id="heroCoco" role="button" tabindex="0" aria-label="Coco si kucing Siam">
+      <div id="cocoHeroSvg"></div>
+      <span class="cat-tag">COCO</span>
+    </div>
+    <div class="cat-face-badge belki" id="heroBelki" role="button" tabindex="0" aria-label="Belki si kucing hitam mujaer">
+      <div id="belkiHeroSvg"></div>
+      <span class="cat-tag belki-tag">BELKI</span>
+    </div>
+
+    <div class="cars-prop cone-l" id="heroConeL" aria-hidden="true"></div>
+    <div class="cars-prop cone-r" id="heroConeR" aria-hidden="true"></div>
+
+    <!-- Mobil Merah #24 -->
+    <div class="hero-car" id="heroCar" role="button" tabindex="0" aria-label="Mobil merah nomor 24"></div>
+
+    <div class="hero-curb"></div>
+    <div class="hero-road"></div>
+  </div>
+
+  <div class="lede-card">
+    <b>HAPPY BIRTHDAY<b>, BIBUUUUB<br>
+    coco &amp; belki udah siap di kursi penumpang, lesgaaaw jalan-jalan!
+  </div>
+
+  <div class="row">
+    <button class="btn red" id="start" type="button">Gasss Start!</button>
+  </div>
+</section>
+
+<!-- 2. SIM & TANDA TANGAN -->
+<section id="s-license" class="screen" aria-labelledby="lic-t" hidden>
+  <h2 class="sr" id="lic-t">tanda tangan surat izin dulu yaa biar aman sm pakpol</h2>
+  <div class="dl" id="dl">
+    <div class="dl-head">
+      <span>SIM B-24 • CILA APPROVED</span>
+      <span>AKTIF HARI INI</span>
+    </div>
+    <div class="dl-body">
+      <div class="photo" aria-hidden="true">
+        <svg viewBox="0 0 90 90">
+          <circle cx="45" cy="45" r="36" fill="none" stroke="#ffd026" stroke-width="2" stroke-dasharray="4 4"/>
+          <path d="M12 62 V49 Q12 40 24 39 L38 37 Q46 24 62 24 H70 Q78 26 80 41 L84 44 V62 Z" fill="#e3242b" stroke="#1b1226" stroke-width="3"/>
+          <path d="M40 38 Q46 28 60 28 H68 Q73 30 75 38 Z" fill="#fff" stroke="#1b1226" stroke-width="2.5"/>
+          <circle cx="53" cy="34" r="3" fill="#2b8cff"/><circle cx="65" cy="34" r="3" fill="#2b8cff"/>
+          <circle cx="28" cy="63" r="9" fill="#1b1226"/><circle cx="28" cy="63" r="4" fill="#ffd026"/>
+          <circle cx="68" cy="63" r="9" fill="#1b1226"/><circle cx="68" cy="63" r="4" fill="#ffd026"/>
+          <text x="48" y="54" text-anchor="middle" font-family="Bungee,sans-serif" font-size="11" fill="#ffd026">24</text>
+        </svg>
+      </div>
+      <dl>
+        <div><dt>Nama Pengemudi</dt><dd>Devan Darren</dd></div>
+        <div><dt>Umur</dt><dd>24 Tahun</dd></div>
+        <div><dt>Armada</dt><dd>McQueen #24</dd></div>
+        <div><dt>Penumpang</dt><dd>Coco &amp; Belki</dd></div>
+      </dl>
+    </div>
+    <div class="sig-box">
+      <canvas id="sigc"></canvas>
+      <div class="sig-hint" id="sigHint">coret tanda tangan di sini pakai jari / kursor ya</div>
+      <button class="sig-clear" id="sigClear" type="button" hidden>Hapus</button>
+    </div>
+    <div class="stamp" id="stamp">CILA APPROVED</div>
+  </div>
+
+  <div class="row">
+    <button class="btn red" id="toRoad" type="button" disabled>yuk berangkat</button>
+    <button class="btn alt" id="dlSim" type="button" disabled>💾 Download SIM (PNG)</button>
+  </div>
+  <div class="row">
+    <button class="link" id="skipSig" type="button">mls tanda tangan</button>
+  </div>
+</section>
+
+<!-- TOMBOL MENGAMBANG KE KUE (HANYA MUNCUL DI SLIDE 2 / SIM) -->
+<button type="button" class="float-cake-btn" id="floatToCake" hidden>🎂 go to ur cake</button>
+
+<!-- 3. PERJALANAN GEMERLAP JAKARTA -->
+<section id="s-road" class="screen" aria-labelledby="road-t" hidden>
+  <h2 class="sr" id="road-t">asikk jalan jalan sm coco n belkii</h2>
+
+  <!-- Satu Soundtrack di Atas Terhubung ke Spotify -->
+  <div class="spotify-bar">
+    <div class="sp-disc" aria-hidden="true">♫</div>
+    <div class="sp-info">
+      <span class="sp-lbl">Soundtrack Perjalanan • Spotify</span>
+      <span class="sp-title">22 (Taylor's Version) — Taylor Swift</span>
+    </div>
+    <a class="sp-btn" href="https://open.spotify.com/search/Taylor%20Swift%2022" target="_blank" rel="noopener">Buka Spotify</a>
+  </div>
+
+  <div class="hud">
+    <span>POS <span id="hudN">0</span> / 24</span>
+    <span class="hud-landmark" id="hudPlace">Monas • Jakarta</span>
+  </div>
+
+  <div class="pov" id="pov" role="img" aria-label="kemana kitaaa??">
+    <canvas id="povc"></canvas>
+    <div class="chip" id="chip">start</div>
+    <div class="pov-tools">
+      <button type="button" class="mini-btn" id="btnHonk">TIN!</button>
+    </div>
+
+    <!-- Wajah Besar Coco (Siam) & Belki (Hitam Mujaer) di Atas Dashboard -->
+    <div class="dash-cats">
+      <button type="button" class="dash-cat-btn coco" id="dashCoco" aria-label="coco"></button>
+      <button type="button" class="dash-cat-btn belki" id="dashBelki" aria-label="belki"></button>
+    </div>
+  </div>
+
+  <div class="row" id="goRow">
+    <button class="btn red" id="go" type="button">lesgaaw ke Pos 1</button>
+  </div>
+  <div class="row" id="endRow" hidden>
+    <button class="btn red" id="toFinal" type="button">and special for u</button>
+    <button class="btn alt" id="restart" type="button">Ulangi Perjalanan</button>
+  </div>
+
+  <!-- Indikator 24 Pos -->
+  <div class="dots-wrap">
+    <div class="dots-head">
+      <span>Catatan Perjalanan (1–24)</span>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<!-- 3.5. SLIDE KUE BESAR 3 TINGKAT TEMA LIGHTNING MCQUEEN + LILIN ANGKA 24 -->
+<section id="s-cake" class="screen" aria-labelledby="cake-t" hidden>
+  <h2 class="hero-h" id="cake-t">
+    <span class="pill-tag">🎂 SPECIAL BIRTHDAY CAKE • #24 🎂</span>
+    <span class="name" style="margin-top:4px">MAKE A WISH<br>DEVAN DARREN</span>
+  </h2>
+
+  <div class="cake-stage">
+    <svg class="cake-svg" viewBox="0 0 360 350" aria-label="Kue ulang tahun besar 3 tingkat tema Lightning McQueen dengan lilin angka 24">
+      <!-- Piring Kue -->
+      <ellipse cx="180" cy="324" rx="164" ry="18" fill="#ffd026" stroke="#1b1226" stroke-width="4.5"/>
+      <ellipse cx="180" cy="320" rx="146" ry="12" fill="#fffdf8" stroke="#1b1226" stroke-width="3"/>
+
+      <!-- TINGKAT 1 (BAWAH - MERAH MCQUEEN & PETIR KUNING) -->
+      <rect x="34" y="236" width="292" height="82" rx="18" fill="#e3242b" stroke="#1b1226" stroke-width="4.5"/>
+      <path d="M34 252 Q52 268 70 252 Q88 268 106 252 Q124 268 142 252 Q160 268 178 252 Q196 268 214 252 Q232 268 250 252 Q268 268 286 252 Q304 268 326 252 L326 244 Q326 236 308 236 L52 236 Q34 236 34 244 Z" fill="#fffdf8" stroke="#1b1226" stroke-width="3.5"/>
+      <path d="M55 292 L135 274 L122 288 L220 272 L152 302 L166 290 Z" fill="#ffd026" stroke="#1b1226" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="268" cy="288" r="19" fill="#fffdf8" stroke="#1b1226" stroke-width="3.5"/>
+      <text x="268" y="294" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="16" fill="#e3242b">24</text>
+
+      <!-- TINGKAT 2 (TENGAH - HITAM PUTIH BENDERA BALAP) -->
+      <rect x="68" y="164" width="224" height="72" rx="16" fill="#1b1226" stroke="#1b1226" stroke-width="4.5"/>
+      <g fill="#fffdf8">
+        <rect x="76" y="186" width="18" height="16"/><rect x="112" y="186" width="18" height="16"/><rect x="148" y="186" width="18" height="16"/><rect x="184" y="186" width="18" height="16"/><rect x="220" y="186" width="18" height="16"/><rect x="256" y="186" width="18" height="16"/>
+        <rect x="94" y="202" width="18" height="16"/><rect x="130" y="202" width="18" height="16"/><rect x="166" y="202" width="18" height="16"/><rect x="202" y="202" width="18" height="16"/><rect x="238" y="202" width="18" height="16"/>
+      </g>
+      <path d="M68 178 Q86 192 104 178 Q122 192 140 178 Q158 192 176 178 Q194 192 212 178 Q230 192 248 178 Q266 192 292 178 L292 172 Q292 164 276 164 L84 164 Q68 164 68 172 Z" fill="#ffd026" stroke="#1b1226" stroke-width="3.5"/>
+
+      <!-- TINGKAT 3 (ATAS - MERAH RUST-EZE) -->
+      <rect x="104" y="102" width="152" height="62" rx="15" fill="#e3242b" stroke="#1b1226" stroke-width="4.5"/>
+      <path d="M104 114 Q122 126 140 114 Q158 126 176 114 Q194 126 212 114 Q230 126 256 114 L256 110 Q256 102 242 102 L118 102 Q104 102 104 110 Z" fill="#fffdf8" stroke="#1b1226" stroke-width="3.5"/>
+      <text x="180" y="147" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="14" fill="#ffd026" stroke="#1b1226" stroke-width="1">KACHOW!</text>
+
+      <!-- LILIN ANGKA 24 DI ATAS KUE -->
+      <g transform="translate(142,46)">
+        <rect x="14" y="-8" width="4" height="12" rx="2" fill="#1b1226"/>
+        <path class="flame" id="flame2" d="M16 -30 C23 -20, 23 -10, 16 -8 C9 -10, 9 -20, 16 -30 Z" fill="#ffd026" stroke="#ff6b1a" stroke-width="2"/>
+        <circle class="smoke-puff" id="smoke2" cx="16" cy="-16" r="7" fill="#e6e0f0"/>
+        <text x="16" y="50" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="54" fill="#ffd026" stroke="#1b1226" stroke-width="4.5" paint-order="stroke fill">2</text>
+      </g>
+      <g transform="translate(186,46)">
+        <rect x="14" y="-8" width="4" height="12" rx="2" fill="#1b1226"/>
+        <path class="flame" id="flame4" d="M16 -30 C23 -20, 23 -10, 16 -8 C9 -10, 9 -20, 16 -30 Z" fill="#ffd026" stroke="#ff6b1a" stroke-width="2"/>
+        <circle class="smoke-puff" id="smoke4" cx="16" cy="-16" r="7" fill="#e6e0f0"/>
+        <text x="16" y="50" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="54" fill="#38e1ff" stroke="#1b1226" stroke-width="4.5" paint-order="stroke fill">4</text>
+      </g>
+    </svg>
+  </div>
+
+  <p class="cake-wish-note" id="cakeHint">Pejamkan mata, buat harapan terbaikmu di usia 24, lalu tiup lilinnya!</p>
+
+  <div class="row">
+    <button class="btn red" id="blowCandleBtn" type="button">💨 TIUP LILIN 24</button>
+  </div>
+  <div class="row" id="afterBlowRow" hidden>
+    <button class="btn" id="toFinalFromCake" type="button">💌 BUKA SURAT UCAPAN TERAKHIR</button>
+  </div>
+  <div class="row">
+    <button class="link" id="backFromCake" type="button">← kembali sebelumnya</button>
+  </div>
+</section>
+
+<!-- 4. UCAPAN TERAKHIR -->
+<section id="s-final" class="screen" aria-labelledby="fin-t" hidden>
+  <h2 class="hero-h" id="fin-t">
+    <span class="pill-tag">🏁PISTON CUP CHAMPION • HAPPY BIRTHDAY🏁</span>
+    <span class="num-row">
+      <span class="flag-slot" data-side="left" aria-hidden="true"></span>
+      <span class="num" aria-label="ke-24">24</span>
+      <span class="flag-slot" data-side="right" aria-hidden="true"></span>
+    </span>
+    <span class="name">DEVAN DARREN</span>
+  </h2>
+
+  <div class="balloons" aria-hidden="true">
+    <i class="balloon" style="left:6%;background:#ff4d6d"></i>
+    <i class="balloon" style="left:21%;background:#ffd026;animation-delay:-1s"></i>
+    <i class="balloon" style="left:36%;background:#38e1ff;animation-delay:-2s"></i>
+    <i class="balloon" style="left:51%;background:#1ed760;animation-delay:-.5s"></i>
+    <i class="balloon" style="left:66%;background:#b36bff;animation-delay:-1.6s"></i>
+    <i class="balloon" style="left:81%;background:#ff8a3d;animation-delay:-2.4s"></i>
+  </div>
+
+  <div class="fin-card">
+    <div class="fin-cats" id="finCats"></div>
+    <div class="fin-cars-strip" id="finCarsStrip" aria-hidden="true"></div>
+    <p>thank you for being born and for somehow crossing paths with me. i'm really glad that life introduced me to someone like you. mungkin aku nggak selalu bisa mengungkapkan betapa aku menghargai kehadiran kamu, but i hope you know that i'm genuinely happy to have you around. here's to more laughs, more memories, and more silly moments together. stay as wonderful as you are, kak. proud of u always sayaaang. lots of happy for youuu!</p>
+    <div class="fin-sign">from princess, coco &amp; belki</div>
+  </div>
+
+  <!-- SERTIFIKAT JUARA PISTON CUP #24 -->
+  <div class="cert-card" id="certCard" aria-label="Sertifikat Juara Piston Cup #24">
+    <span class="cert-ribbon">🏆 OFFICIAL PISTON CUP #24 🏆</span>
+    <div class="cert-trophy" id="certTrophy" aria-hidden="true"></div>
+    <span class="cert-sub">Sertifikat Juara Balapan Diberikan Kepada</span>
+    <div class="cert-winner">DEVAN DARREN</div>
+    <p class="cert-desc">Atas keberhasilan bertahan dan bertumbuh selama 24 tahun, melewati banyak cerita, drama, tawa, dan kejutan kehidupan. Selamat datang di chapter 24, sayang.</p>
+    <div class="cert-date-pill" id="certDate">EDISI ULANG TAHUN KE-24</div>
+    <div class="cert-sigs">
+      <div class="cert-sig-box">
+        <div class="cert-sig-art" aria-hidden="true">
+          <svg viewBox="0 0 90 42"><path d="M12 28 Q26 10 38 26 T62 22 Q72 16 78 27" fill="none" stroke="#4e3022" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="14" r="3" fill="#4e3022"/><circle cx="34" cy="11" r="3" fill="#4e3022"/><circle cx="44" cy="14" r="3" fill="#4e3022"/></svg>
+        </div>
+        <span class="cert-sig-name">COCO</span>
+        <span class="cert-sig-role">Co-Driver</span>
+      </div>
+      <div class="cert-sig-box">
+        <div class="cert-sig-art" aria-hidden="true">
+          <svg viewBox="0 0 90 42"><path d="M14 26 L28 14 L38 29 L52 13 L64 28 L76 18" fill="none" stroke="#1b1226" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="45" cy="33" r="3" fill="#1b1226"/><circle cx="55" cy="33" r="3" fill="#1b1226"/></svg>
+        </div>
+        <span class="cert-sig-name">BELKI</span>
+        <span class="cert-sig-role">Navigator</span>
+      </div>
+      <div class="cert-sig-box">
+        <div class="cert-sig-art" aria-hidden="true">
+          <svg viewBox="0 0 90 42"><path d="M15 28 C22 10, 34 34, 42 16 C48 28, 56 14, 65 25 C70 29, 75 20, 79 22" fill="none" stroke="#e3242b" stroke-width="3" stroke-linecap="round"/><path d="M68 11 L70 15 L74 15 L71 18 L72 22 L68 19 L64 22 L65 18 L62 15 L66 15 Z" fill="#ffd026" stroke="#1b1226" stroke-width="1.2"/></svg>
+        </div>
+        <span class="cert-sig-name">CILA</span>
+        <span class="cert-sig-role">Princess</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <button class="btn red" id="dlCert" type="button">🏆 Download Sertifikat (PNG)</button>
+  </div>
+
+  <div class="row">
+    <button class="btn alt" id="back" type="button">balik ke jalan</button>
+    <button class="btn" id="backToCakeBtn" type="button">🎂 to ur cake</button>
+  </div>
+  <div class="row">
+    <button class="link" id="restart2" type="button">ulang dari awal</button>
+  </div>
+</section>
+
+<!-- POP-UP MODAL UCAPAN DI SETIAP POS -->
+<div class="modal-backdrop" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="popTitle">
+  <div class="popup-card">
+    <div class="popup-top">
+      <span class="popup-pos" id="popPos">POS 1 / 24</span>
+      <div class="popup-cats" id="popCats"></div>
+    </div>
+    <div class="popup-body">
+      <span class="popup-loc" id="popLoc">POS 1 - EDINBURGH</span>
+      <h2 id="popTitle">1. HEYYY WELKAM TO THE JOURNEYYY, HAPPY 24!! LET'S SEE, CHECK IT OUT!!</h2>
+      <p id="popText"></p>
+    </div>
+    <div class="popup-foot">
+      <button type="button" class="btn red" id="popNextBtn" style="width:100%">lanjut ke pos berikutnya</button>
+      <button type="button" class="btn alt" id="popCloseBtn" style="width:100%;min-height:44px;font-size:.82rem">Tutup &amp; Lihat Jalanan</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id){ return document.getElementById(id); }
+
+  /* ---------- EFEK SUARA ---------- */
+  var audioCtx = null;
+  function getAudio(){
+    if (!audioCtx){
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) audioCtx = new AC();
+    }
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    return audioCtx;
+  }
+  function playHonk(){
+    var ctx = getAudio(); if (!ctx) return;
+    var now = ctx.currentTime;
+    var notes = [523.25, 659.25, 783.99, 1046.5];
+    notes.forEach(function(freq, idx){
+      var t = now + idx * 0.065;
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'triangle';
+      o.frequency.setValueAtTime(freq, t);
+      g.gain.setValueAtTime(0.001, t);
+      g.gain.linearRampToValueAtTime(0.11, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t); o.stop(t + 0.23);
+    });
+  }
+  function playMeow(pitch){
+    var ctx = getAudio(); if (!ctx) return;
+    var now = ctx.currentTime;
+    var o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(pitch * 0.9, now);
+    o.frequency.exponentialRampToValueAtTime(pitch * 1.25, now + 0.11);
+    o.frequency.exponentialRampToValueAtTime(pitch * 0.78, now + 0.30);
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.linearRampToValueAtTime(0.11, now + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+    o.connect(g); g.connect(ctx.destination);
+    o.start(now); o.stop(now + 0.33);
+  }
+  function playVroom(){
+    var ctx = getAudio(); if (!ctx) return;
+    var now = ctx.currentTime;
+    var notes = [392.00, 493.88, 587.33, 783.99];
+    notes.forEach(function(freq, idx){
+      var t = now + idx * 0.08;
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine';
+      o.frequency.setValueAtTime(freq, t);
+      g.gain.setValueAtTime(0.001, t);
+      g.gain.linearRampToValueAtTime(0.1, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.26);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t); o.stop(t + 0.27);
+    });
+  }
+
+  var toastTimer = 0;
+  function showToast(msg){
+    var el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2300);
+  }
+
+  /* ---------- ILUSTRASI WAJAH BESAR COCO (SIAM) & BELKI (HITAM MUJAER) ---------- */
+  var COCO_FACE_SVG = '<svg viewBox="0 0 120 112" aria-hidden="true">'
+    + '<path d="M18 52 L12 12 L48 30 Z" fill="#4a2e20" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M102 52 L108 12 L72 30 Z" fill="#4a2e20" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M22 44 L18 21 L40 32 Z" fill="#7d533d"/>'
+    + '<path d="M98 44 L102 21 L80 32 Z" fill="#7d533d"/>'
+    + '<ellipse cx="60" cy="64" rx="46" ry="40" fill="#f5e6cf" stroke="#1b1226" stroke-width="4"/>'
+    + '<path d="M14 64 L7 60 L15 72 L9 76 L18 81" fill="#f5e6cf" stroke="#1b1226" stroke-width="3.5" stroke-linejoin="round"/>'
+    + '<path d="M106 64 L113 60 L105 72 L111 76 L102 81" fill="#f5e6cf" stroke="#1b1226" stroke-width="3.5" stroke-linejoin="round"/>'
+    + '<ellipse cx="60" cy="66" rx="28" ry="23" fill="#4e3022"/>'
+    + '<ellipse cx="44" cy="62" rx="13" ry="12" fill="#4e3022"/>'
+    + '<ellipse cx="76" cy="62" rx="13" ry="12" fill="#4e3022"/>'
+    + '<circle cx="43" cy="60" r="9.5" fill="#38b6ff" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="43" cy="60" r="5" fill="#1b1226"/>'
+    + '<circle cx="40.5" cy="57" r="2.8" fill="#ffffff"/>'
+    + '<circle cx="77" cy="60" r="9.5" fill="#38b6ff" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="77" cy="60" r="5" fill="#1b1226"/>'
+    + '<circle cx="74.5" cy="57" r="2.8" fill="#ffffff"/>'
+    + '<path d="M56 71 H64 L60 76 Z" fill="#ff8fa3"/>'
+    + '<path d="M52 79 Q56 83 60 76 Q64 83 68 79" fill="none" stroke="#f5e6cf" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<path d="M26 68 L10 65 M26 75 L10 78 M94 68 L110 65 M94 75 L110 78" stroke="#1b1226" stroke-width="2.2" stroke-linecap="round"/>'
+    + '</svg>';
+
+  var BELKI_FACE_SVG = '<svg viewBox="0 0 120 112" aria-hidden="true">'
+    + '<path d="M18 52 L12 12 L48 30 Z" fill="#23202b" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M102 52 L108 12 L72 30 Z" fill="#23202b" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M22 44 L18 21 L40 32 Z" fill="#5c4d63"/>'
+    + '<path d="M98 44 L102 21 L80 32 Z" fill="#5c4d63"/>'
+    + '<ellipse cx="60" cy="64" rx="46" ry="40" fill="#2b2836" stroke="#1b1226" stroke-width="4"/>'
+    + '<path d="M14 64 L7 60 L15 72 L9 76 L18 81" fill="#2b2836" stroke="#1b1226" stroke-width="3.5" stroke-linejoin="round"/>'
+    + '<path d="M106 64 L113 60 L105 72 L111 76 L102 81" fill="#2b2836" stroke="#1b1226" stroke-width="3.5" stroke-linejoin="round"/>'
+    + '<path d="M46 34 L52 44 L60 36 L68 44 L74 34" fill="none" stroke="#625d73" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '<path d="M22 63 L33 65 M21 71 L32 71 M98 63 L87 65 M99 71 L88 71" stroke="#625d73" stroke-width="3" stroke-linecap="round"/>'
+    + '<ellipse cx="60" cy="76" rx="14" ry="10" fill="#433f52"/>'
+    + '<circle cx="43" cy="60" r="9.5" fill="#ffd026" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="43" cy="60" r="5" fill="#1b1226"/>'
+    + '<circle cx="40.5" cy="57" r="2.8" fill="#ffffff"/>'
+    + '<circle cx="77" cy="60" r="9.5" fill="#ffd026" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="77" cy="60" r="5" fill="#1b1226"/>'
+    + '<circle cx="74.5" cy="57" r="2.8" fill="#ffffff"/>'
+    + '<path d="M56 71 H64 L60 76 Z" fill="#ff7597"/>'
+    + '<path d="M52 79 Q56 83 60 76 Q64 83 68 79" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<path d="M26 68 L10 65 M26 75 L10 78 M94 68 L110 65 M94 75 L110 78" stroke="#9b95ad" stroke-width="2.2" stroke-linecap="round"/>'
+    + '</svg>';
+
+  /* ---------- ILUSTRASI KEPALA PEREMPUAN BERHIJAB & LAKI-LAKI ---------- */
+  var HIJAB_GIRL_SVG = '<svg class="human-head" viewBox="0 0 120 120" aria-label="Perempuan berhijab">'
+    + '<path d="M22 64 C20 30, 38 14, 60 14 C82 14, 100 30, 98 64 C97 86, 88 106, 60 108 C32 106, 23 86, 22 64 Z" fill="#d94e78" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M32 58 C32 34, 44 23, 60 23 C76 23, 88 34, 88 58 C88 78, 76 92, 60 92 C44 92, 32 78, 32 58 Z" fill="#ffe4cf" stroke="#1b1226" stroke-width="3.5"/>'
+    + '<path d="M32 54 Q60 28 88 54" fill="none" stroke="#9e2a4f" stroke-width="3" stroke-linecap="round"/>'
+    + '<path d="M26 84 Q60 100 94 84" fill="none" stroke="#9e2a4f" stroke-width="3" stroke-linecap="round"/>'
+    + '<path d="M40 50 Q46 46 52 50 M68 50 Q74 46 80 50" fill="none" stroke="#1b1226" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<circle cx="46" cy="58" r="5.5" fill="#1b1226"/>'
+    + '<circle cx="44.2" cy="56" r="2" fill="#ffffff"/>'
+    + '<circle cx="74" cy="58" r="5.5" fill="#1b1226"/>'
+    + '<circle cx="72.2" cy="56" r="2" fill="#ffffff"/>'
+    + '<ellipse cx="39" cy="67" rx="5.5" ry="3.2" fill="#ff8fa3" opacity=".75"/>'
+    + '<ellipse cx="81" cy="67" rx="5.5" ry="3.2" fill="#ff8fa3" opacity=".75"/>'
+    + '<path d="M51 73 Q60 82 69 73" fill="none" stroke="#1b1226" stroke-width="3" stroke-linecap="round"/>'
+    + '</svg>';
+
+  var BOY_HEAD_SVG = '<svg class="human-head" viewBox="0 0 120 120" aria-label="Laki-laki">'
+    + '<circle cx="26" cy="64" r="8" fill="#f5cfb4" stroke="#1b1226" stroke-width="3.5"/>'
+    + '<circle cx="94" cy="64" r="8" fill="#f5cfb4" stroke="#1b1226" stroke-width="3.5"/>'
+    + '<path d="M30 56 C30 34, 42 22, 60 22 C78 22, 90 34, 90 56 C90 80, 77 96, 60 96 C43 96, 30 80, 30 56 Z" fill="#f9d8be" stroke="#1b1226" stroke-width="4"/>'
+    + '<path d="M27 56 C25 28, 40 13, 62 13 C82 13, 95 27, 93 56 C89 42, 81 36, 72 35 C63 41, 48 41, 39 35 C32 39, 29 46, 27 56 Z" fill="#1f1b2c" stroke="#1b1226" stroke-width="3.5" stroke-linejoin="round"/>'
+    + '<path d="M46 21 Q58 29 73 22" fill="none" stroke="#3c3552" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<path d="M40 50 Q46 47 52 50 M68 50 Q74 47 80 50" fill="none" stroke="#1b1226" stroke-width="2.8" stroke-linecap="round"/>'
+    + '<circle cx="46" cy="58" r="5.5" fill="#1b1226"/>'
+    + '<circle cx="44.2" cy="56" r="2" fill="#ffffff"/>'
+    + '<circle cx="74" cy="58" r="5.5" fill="#1b1226"/>'
+    + '<circle cx="72.2" cy="56" r="2" fill="#ffffff"/>'
+    + '<ellipse cx="39" cy="67" rx="5" ry="3" fill="#ff9e9e" opacity=".6"/>'
+    + '<ellipse cx="81" cy="67" rx="5" ry="3" fill="#ff9e9e" opacity=".6"/>'
+    + '<path d="M50 73 Q60 83 70 73" fill="none" stroke="#1b1226" stroke-width="3" stroke-linecap="round"/>'
+    + '</svg>';
+
+  /* ---------- ELEMEN IKONIK CARS: BENDERA KOTAK-KOTAK, PISTON CUP, COZY CONE, BAN LIGHTYEAR ---------- */
+  var CHECKERED_FLAG_SVG = '<svg viewBox="0 0 64 64">'
+    + '<rect x="8" y="8" width="5" height="50" rx="2.5" fill="#ffd026" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<path d="M13 10 Q32 6 54 12 L52 38 Q32 32 13 36 Z" fill="#ffffff" stroke="#1b1226" stroke-width="2.5" stroke-linejoin="round"/>'
+    + '<path d="M13 10 L23 9 L23 18 L13 19 Z M33 9 L43 10 L43 19 L33 18 Z M23 18 L33 18 L33 27 L23 27 Z M43 19 L53 20 L53 29 L43 28 Z M13 28 L23 27 L23 36 L13 36 Z M33 27 L43 28 L43 37 L33 36 Z" fill="#1b1226"/>'
+    + '</svg>';
+
+  var PISTON_CUP_SVG = '<svg viewBox="0 0 64 64">'
+    + '<path d="M18 12 H46 L42 32 Q32 40 22 32 Z" fill="#ffd026" stroke="#1b1226" stroke-width="3" stroke-linejoin="round"/>'
+    + '<path d="M18 16 H10 Q8 24 18 26 M46 16 H54 Q56 24 46 26" fill="none" stroke="#ffd026" stroke-width="3.5" stroke-linecap="round"/>'
+    + '<rect x="28" y="34" width="8" height="12" fill="#e3242b" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<rect x="18" y="46" width="28" height="10" rx="3" fill="#1b1226"/>'
+    + '<text x="32" y="25" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="10" fill="#e3242b">24</text>'
+    + '</svg>';
+
+  var COZY_CONE_SVG = '<svg viewBox="0 0 64 64">'
+    + '<ellipse cx="32" cy="54" rx="22" ry="6" fill="#ff6b1a" stroke="#1b1226" stroke-width="3"/>'
+    + '<path d="M16 53 L28 12 Q32 9 36 12 L48 53 Z" fill="#ff6b1a" stroke="#1b1226" stroke-width="3" stroke-linejoin="round"/>'
+    + '<path d="M22 34 H42 L44 41 H20 Z" fill="#ffffff" stroke="#1b1226" stroke-width="2"/>'
+    + '<path d="M25 22 H39 L41 27 H23 Z" fill="#ffffff" stroke="#1b1226" stroke-width="2"/>'
+    + '</svg>';
+
+  var LIGHTYEAR_TIRE_SVG = '<svg viewBox="0 0 64 64">'
+    + '<circle cx="32" cy="32" r="26" fill="#1b1226" stroke="#000" stroke-width="2"/>'
+    + '<circle cx="32" cy="32" r="14" fill="#e3242b" stroke="#ffd026" stroke-width="3"/>'
+    + '<circle cx="32" cy="32" r="5" fill="#ffd026"/>'
+    + '<path d="M14 18 A22 22 0 0 1 50 18" fill="none" stroke="#ffd026" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="4 3"/>'
+    + '<path d="M14 46 A22 22 0 0 0 50 46" fill="none" stroke="#ffd026" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="4 3"/>'
+    + '</svg>';
+
+  /* ---------- MOBIL MERAH #24 ALA LIGHTNING MCQUEEN ---------- */
+  var CAR_SVG = '<svg viewBox="0 0 280 135" aria-hidden="true">'
+    + '<ellipse cx="140" cy="126" rx="116" ry="7" fill="rgba(0,0,0,.35)"/>'
+    + '<g class="car-bob">'
+    + '<path d="M22 62 L14 44 H36 L42 62 Z" fill="#e3242b" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M24 98 V78 Q24 63 44 61 L74 58 Q94 30 132 29 H172 Q206 31 220 60 L246 65 Q262 69 262 85 V98 Q262 105 252 105 H34 Q24 105 24 98 Z" fill="#e3242b" stroke="#1b1226" stroke-width="4.5" stroke-linejoin="round"/>'
+    + '<path d="M92 59 Q104 38 134 37 H174 Q196 39 208 59 Z" fill="#ffffff" stroke="#1b1226" stroke-width="4" stroke-linejoin="round"/>'
+    + '<path d="M94 45 Q150 39 204 45" fill="none" stroke="#e3242b" stroke-width="5" stroke-linecap="round"/>'
+    + '<circle cx="134" cy="50" r="7.5" fill="#2b8cff" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="134" cy="50" r="3.5" fill="#1b1226"/>'
+    + '<circle cx="131.5" cy="47.5" r="2" fill="#ffffff"/>'
+    + '<circle cx="172" cy="50" r="7.5" fill="#2b8cff" stroke="#1b1226" stroke-width="2.5"/>'
+    + '<circle cx="172" cy="50" r="3.5" fill="#1b1226"/>'
+    + '<circle cx="169.5" cy="47.5" r="2" fill="#ffffff"/>'
+    + '<path d="M44 82 L108 72 L98 83 L196 74 L136 92 L146 82 Z" fill="#ffd026" stroke="#1b1226" stroke-width="2.5" stroke-linejoin="round"/>'
+    + '<circle cx="144" cy="83" r="16" fill="#ffffff" stroke="#1b1226" stroke-width="3.5"/>'
+    + '<text x="144" y="89" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="16" fill="#e3242b">24</text>'
+    + '<path d="M226 86 Q242 96 256 85" fill="none" stroke="#1b1226" stroke-width="3.5" stroke-linecap="round"/>'
+    + '<path d="M232 88 Q242 93 251 87" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<ellipse cx="246" cy="72" rx="8" ry="5" transform="rotate(-15 246 72)" fill="#ffd026" stroke="#1b1226" stroke-width="2.5"/>'
+    + '</g>'
+    + wheel(78) + wheel(206)
+    + '</svg>';
+
+  function wheel(cx){
+    return '<g class="wheel"><circle cx="'+cx+'" cy="105" r="23" fill="#1b1226"/>'
+      + '<circle cx="'+cx+'" cy="105" r="13" fill="#e3242b" stroke="#ffffff" stroke-width="2.5"/>'
+      + '<circle cx="'+cx+'" cy="105" r="5" fill="#ffd026"/>'
+      + '<path d="M'+(cx-10)+' 105 H'+(cx+10)+' M'+cx+' 95 V115" stroke="#1b1226" stroke-width="2.5" stroke-linecap="round"/></g>';
+  }
+
+  var jktSkySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="95" viewBox="0 0 460 95">'
+    + '<rect x="15" y="34" width="38" height="61" fill="#121642" stroke="#38e1ff" stroke-width="1.5"/>'
+    + '<rect x="65" y="18" width="44" height="77" fill="#161b4d" stroke="#ff5c93" stroke-width="1.5"/>'
+    + '<path d="M148 95 V84 H134 V78 H144 L147 22 H153 L156 78 H166 V84 H152 V95 Z" fill="#121642" stroke="#ffd026" stroke-width="1.5"/>'
+    + '<circle cx="150" cy="17" r="4" fill="#ffd026"/>'
+    + '<rect x="190" y="26" width="46" height="69" fill="#121642" stroke="#38e1ff" stroke-width="1.5"/>'
+    + '<rect x="252" y="14" width="40" height="81" fill="#161b4d" stroke="#ffd026" stroke-width="1.5"/>'
+    + '<rect x="310" y="32" width="52" height="63" fill="#121642" stroke="#ff5c93" stroke-width="1.5"/>'
+    + '<rect x="380" y="22" width="44" height="73" fill="#161b4d" stroke="#38e1ff" stroke-width="1.5"/>'
+    + '</svg>';
+  $('heroSkyline').style.backgroundImage = 'url("data:image/svg+xml,' + encodeURIComponent(jktSkySvg) + '")';
+
+  $('heroCar').innerHTML = CAR_SVG;
+  $('cocoHeroSvg').innerHTML = COCO_FACE_SVG;
+  $('belkiHeroSvg').innerHTML = BELKI_FACE_SVG;
+  $('heroTireProp').innerHTML = LIGHTYEAR_TIRE_SVG;
+  $('heroTrophyProp').innerHTML = PISTON_CUP_SVG;
+  $('heroConeL').innerHTML = COZY_CONE_SVG;
+  $('heroConeR').innerHTML = COZY_CONE_SVG;
+  $('dashCoco').innerHTML = COCO_FACE_SVG;
+  $('dashBelki').innerHTML = BELKI_FACE_SVG;
+  $('popCats').innerHTML = COCO_FACE_SVG + BELKI_FACE_SVG;
+  $('finCats').innerHTML = COCO_FACE_SVG + HIJAB_GIRL_SVG + BOY_HEAD_SVG + BELKI_FACE_SVG;
+  $('finCarsStrip').innerHTML = LIGHTYEAR_TIRE_SVG + COZY_CONE_SVG + PISTON_CUP_SVG + COZY_CONE_SVG + LIGHTYEAR_TIRE_SVG;
+  $('certTrophy').innerHTML = PISTON_CUP_SVG;
+
+  /* ---------- DOWNLOAD SERTIFIKAT JUARA PISTON CUP #24 (PNG) ---------- */
+  function downloadPistonCert(){
+    var c = document.createElement('canvas');
+    c.width = 960; c.height = 1240;
+    var ctx = c.getContext('2d');
+
+    var bg = ctx.createLinearGradient(0, 0, 0, 1240);
+    bg.addColorStop(0, '#fffdf8');
+    bg.addColorStop(1, '#fff2c2');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 960, 1240);
+
+    ctx.strokeStyle = '#1b1226';
+    ctx.lineWidth = 14;
+    ctx.strokeRect(24, 24, 912, 1192);
+
+    ctx.save();
+    ctx.strokeStyle = '#e3242b';
+    ctx.lineWidth = 5;
+    ctx.setLineDash([16, 12]);
+    ctx.strokeRect(48, 48, 864, 1144);
+    ctx.restore();
+
+    ctx.fillStyle = '#e3242b';
+    ctx.beginPath();
+    ctx.roundRect(210, 86, 540, 58, 29);
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = '#1b1226';
+    ctx.stroke();
+
+    ctx.fillStyle = '#ffd026';
+    ctx.font = '800 26px Bungee, Impact, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('OFFICIAL PISTON CUP #24', 480, 124);
+
+    ctx.save();
+    ctx.translate(480, 260);
+    ctx.fillStyle = '#ffd026';
+    ctx.strokeStyle = '#1b1226';
+    ctx.lineWidth = 7;
+    ctx.beginPath();
+    ctx.moveTo(-64, -75); ctx.lineTo(64, -75); ctx.lineTo(48, 12);
+    ctx.quadraticCurveTo(0, 44, -48, 12); ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(-64, -55); ctx.lineTo(-96, -55); ctx.quadraticCurveTo(-104, -22, -62, -14);
+    ctx.moveTo(64, -55); ctx.lineTo(96, -55); ctx.quadraticCurveTo(104, -22, 62, -14);
+    ctx.stroke();
+    ctx.fillStyle = '#e3242b';
+    ctx.fillRect(-16, 22, 32, 48);
+    ctx.strokeRect(-16, 22, 32, 48);
+    ctx.fillStyle = '#1b1226';
+    ctx.fillRect(-60, 70, 120, 34);
+    ctx.fillStyle = '#e3242b';
+    ctx.font = '800 34px Bungee, Impact, sans-serif';
+    ctx.fillText('24', 0, -24);
+    ctx.restore();
+
+    ctx.fillStyle = '#6c587a';
+    ctx.font = '800 24px "Plus Jakarta Sans", sans-serif';
+    ctx.fillText('SERTIFIKAT JUARA BALAPAN DIBERIKAN KEPADA', 480, 425);
+
+    ctx.fillStyle = '#e3242b';
+    ctx.font = '800 66px Bungee, Impact, sans-serif';
+    ctx.fillText('DEVAN DARREN', 480, 515);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#1b1226';
+    ctx.strokeText('DEVAN DARREN', 480, 515);
+
+    ctx.fillStyle = '#2c2038';
+    ctx.font = '600 27px "Plus Jakarta Sans", sans-serif';
+    ctx.fillText('Atas keberhasilan bertahan dan bertumbuh selama 24 tahun,', 480, 595);
+    ctx.fillText('melewati banyak cerita, drama, tawa, dan kejutan kehidupan.', 480, 636);
+    ctx.fillText('Selamat datang di chapter 24, sayang.', 480, 677);
+
+    ctx.fillStyle = '#ffd026';
+    ctx.beginPath();
+    ctx.roundRect(230, 730, 500, 56, 16);
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = '#1b1226';
+    ctx.stroke();
+    ctx.fillStyle = '#1b1226';
+    ctx.font = '800 24px Bungee, Impact, sans-serif';
+    ctx.fillText('EDISI ULANG TAHUN KE-24', 480, 767);
+
+    ctx.save();
+    ctx.strokeStyle = 'rgba(27,18,38,0.28)';
+    ctx.lineWidth = 3;
+    ctx.setLineDash([10, 8]);
+    ctx.beginPath();
+    ctx.moveTo(90, 855); ctx.lineTo(870, 855);
+    ctx.stroke();
+    ctx.restore();
+
+    var cols = [215, 480, 745];
+    ctx.strokeStyle = '#4e3022'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cols[0]-65, 965); ctx.quadraticCurveTo(cols[0]-30, 915, cols[0], 958);
+    ctx.quadraticCurveTo(cols[0]+35, 990, cols[0]+65, 945);
+    ctx.stroke();
+    ctx.fillStyle = '#4e3022';
+    [[-22,920],[0,912],[22,920]].forEach(function(p){ ctx.beginPath(); ctx.arc(cols[0]+p[0], p[1], 6, 0, 6.283); ctx.fill(); });
+
+    ctx.strokeStyle = '#1b1226'; ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(cols[1]-65, 960); ctx.lineTo(cols[1]-32, 922); ctx.lineTo(cols[1]-6, 968);
+    ctx.lineTo(cols[1]+26, 918); ctx.lineTo(cols[1]+62, 955);
+    ctx.stroke();
+
+    ctx.strokeStyle = '#e3242b'; ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(cols[2]-68, 965);
+    ctx.bezierCurveTo(cols[2]-45, 905, cols[2]-15, 985, cols[2]+8, 925);
+    ctx.bezierCurveTo(cols[2]+25, 965, cols[2]+48, 918, cols[2]+68, 948);
+    ctx.stroke();
+
+    var names = ['COCO', 'BELKI', 'CILA'];
+    var roles = ['Co-Driver', 'Navigator', 'Princess'];
+    for (var i = 0; i < 3; i++){
+      ctx.fillStyle = '#1b1226';
+      ctx.font = '800 26px Bungee, Impact, sans-serif';
+      ctx.fillText(names[i], cols[i], 1035);
+      ctx.fillStyle = '#6c587a';
+      ctx.font = '700 20px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(roles[i], cols[i], 1068);
+    }
+
+    var link = document.createElement('a');
+    link.download = 'Sertifikat-Piston-Cup-24-Devan-Darren.png';
+    link.href = c.toDataURL('image/png');
+    link.click();
+    showToast('🏆 Sertifikat Piston Cup #24 berhasil diunduh!');
+  }
+
+  $('certDate').textContent = 'EDISI ULANG TAHUN KE-24';
+  $('dlCert').addEventListener('click', downloadPistonCert);
+
+  document.querySelectorAll('.flag-slot').forEach(function(el){
+    var side = el.dataset.side || 'left';
+    el.innerHTML = CHECKERED_FLAG_SVG.replace('<svg ', '<svg class="checkered-flag-svg ' + side + '" ');
+  });
+
+  function sparkCats(x, y){
+    if (RM) return;
+    sizeCv();
+    for (var i = 0; i < 16; i++){
+      var an = -Math.PI + Math.random()*Math.PI, sp = 3 + Math.random()*5;
+      addPart(x, y, Math.cos(an)*sp, Math.sin(an)*sp - 2, .18, 45);
+    }
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+
+  $('heroCoco').addEventListener('click', function(e){
+    playMeow(660);
+    sparkCats(e.clientX || innerWidth*0.25, e.clientY || innerHeight*0.45);
+    showToast('Coco: Meooow! Selamat ulang tahun ke-24 Devan! 🐾');
+  });
+  $('heroBelki').addEventListener('click', function(e){
+    playMeow(460);
+    sparkCats(e.clientX || innerWidth*0.75, e.clientY || innerHeight*0.45);
+    showToast('Belki: Mrrrow! Siap ngebut ke 24 pos bareng! 🐾');
+  });
+  $('heroCar').addEventListener('click', function(){
+    playHonk();
+    showToast('⚡ KACHOW! Mobil #24 siap tancap gas!');
+  });
+  $('dashCoco').addEventListener('click', function(e){
+    playMeow(680);
+    sparkCats(e.clientX || innerWidth*0.25, e.clientY || innerHeight*0.65);
+    showToast('Coco: Hati-hati nyetirnya ya bibuub! 💖');
+  });
+  $('dashBelki').addEventListener('click', function(e){
+    playMeow(450);
+    sparkCats(e.clientX || innerWidth*0.75, e.clientY || innerHeight*0.65);
+    showToast('Belki: Gas terus jangan kasih kendor! ⚡');
+  });
+
+  /* ---------- NAVIGASI LAYAR ---------- */
+  var current = 'hero', prevScreen = 'road';
+  var SCREENS = { hero: $('s-hero'), license: $('s-license'), road: $('s-road'), cake: $('s-cake'), final: $('s-final') };
+  function show(name){
+    if (name !== current) prevScreen = current;
+    current = name;
+    Object.keys(SCREENS).forEach(function(k){
+      SCREENS[k].hidden = (k !== name);
+    });
+    $('floatToCake').hidden = (name !== 'license');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (name === 'license'){
+      sizeSig();
+    } else if (name === 'road'){
+      sizePov();
+      startLoop();
+    } else {
+      stopLoop();
+      if (name === 'final') party();
+    }
+  }
+
+  /* ---------- LOGIKA KUE BESAR 3 TINGKAT & TIUP LILIN ---------- */
+  var candlesBlown = false;
+  function resetCake(){
+    candlesBlown = false;
+    $('flame2').classList.remove('out');
+    $('flame4').classList.remove('out');
+    $('smoke2').classList.remove('rise');
+    $('smoke4').classList.remove('rise');
+    $('blowCandleBtn').hidden = false;
+    $('afterBlowRow').hidden = true;
+    $('cakeHint').textContent = 'merem, buat harapan terbaik kamu di usia 24, lalu tiup lilinnya!';
+  }
+  $('floatToCake').addEventListener('click', function(){
+    resetCake();
+    show('cake');
+  });
+  $('blowCandleBtn').addEventListener('click', function(){
+    if (candlesBlown) return;
+    candlesBlown = true;
+    $('flame2').classList.add('out');
+    $('flame4').classList.add('out');
+    $('smoke2').classList.add('rise');
+    $('smoke4').classList.add('rise');
+    $('blowCandleBtn').hidden = true;
+    $('afterBlowRow').hidden = false;
+    $('cakeHint').textContent = 'YEAAAY! Semoga semua wish ke-24 devan  terkabul! aamiin';
+    playHonk();
+    sizeCv();
+    burstAll();
+    setTimeout(burstAll, 700);
+  });
+  $('toFinalFromCake').addEventListener('click', function(){ show('final'); });
+  $('backFromCake').addEventListener('click', function(){ show(prevScreen || 'road'); });
+  $('backToCakeBtn').addEventListener('click', function(){ show('cake'); });
+
+  $('start').addEventListener('click', function(){
+    playVroom();
+    show('license');
+  });
+
+  /* ---------- KANVAS TANDA TANGAN SIM ---------- */
+  var sigc = $('sigc'), sctx = sigc.getContext('2d'), drawing = false, hasSig = false;
+  function sizeSig(){
+    var dpr = Math.min(devicePixelRatio || 1, 2);
+    var r = sigc.getBoundingClientRect();
+    if (!r.width) return;
+    sigc.width = r.width * dpr;
+    sigc.height = r.height * dpr;
+    sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    sctx.lineWidth = 3.2; sctx.lineCap = 'round'; sctx.lineJoin = 'round'; sctx.strokeStyle = '#1b1226';
+  }
+  function posOf(e){
+    var r = sigc.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  }
+  function markSigned(auto){
+    if (hasSig) return;
+    hasSig = true;
+    $('sigHint').hidden = true;
+    $('sigClear').hidden = auto;
+    $('dl').classList.add('signed');
+    $('toRoad').disabled = false;
+    $('dlSim').disabled = false;
+    playHonk();
+  }
+  sigc.addEventListener('pointerdown', function(e){
+    drawing = true; sigc.setPointerCapture(e.pointerId);
+    var p = posOf(e); sctx.beginPath(); sctx.moveTo(p.x, p.y);
+  });
+  sigc.addEventListener('pointermove', function(e){
+    if (!drawing) return;
+    var p = posOf(e); sctx.lineTo(p.x, p.y); sctx.stroke(); markSigned(false);
+  });
+  sigc.addEventListener('pointerup', function(){ drawing = false; });
+  sigc.addEventListener('pointercancel', function(){ drawing = false; });
+  $('sigClear').addEventListener('click', function(){
+    sctx.clearRect(0, 0, sigc.width, sigc.height);
+    hasSig = false; $('sigHint').hidden = false; $('sigClear').hidden = true;
+    $('dl').classList.remove('signed'); $('toRoad').disabled = true; $('dlSim').disabled = true;
+  });
+  $('skipSig').addEventListener('click', function(){
+    sctx.clearRect(0, 0, sigc.width, sigc.height);
+    sctx.font = 'italic 700 22px Georgia,serif'; sctx.fillStyle = '#1b1226';
+    sctx.fillText('Devan Darren ★', 24, 68);
+    markSigned(true);
+  });
+
+  function downloadSimCard(){
+    var c = document.createElement('canvas');
+    c.width = 960; c.height = 680;
+    var ctx = c.getContext('2d');
+
+    ctx.fillStyle = '#fffdf8';
+    ctx.beginPath();
+    ctx.roundRect(16, 16, 928, 648, 36);
+    ctx.fill();
+    ctx.lineWidth = 10;
+    ctx.strokeStyle = '#1b1226';
+    ctx.stroke();
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.roundRect(21, 21, 918, 92, [31, 31, 0, 0]);
+    ctx.fillStyle = '#e3242b';
+    ctx.fill();
+    ctx.restore();
+
+    ctx.beginPath();
+    ctx.moveTo(16, 113); ctx.lineTo(944, 113);
+    ctx.lineWidth = 8; ctx.strokeStyle = '#1b1226'; ctx.stroke();
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '800 26px Bungee, Impact, sans-serif';
+    ctx.textAlign = 'left';
+    ctx.fillText('SIM B-24 • CILA APPROVED', 46, 76);
+
+    ctx.fillStyle = '#ffd026';
+    ctx.beginPath();
+    ctx.roundRect(685, 42, 225, 48, 24);
+    ctx.fill();
+    ctx.lineWidth = 5; ctx.strokeStyle = '#1b1226'; ctx.stroke();
+    ctx.fillStyle = '#1b1226';
+    ctx.font = '800 20px Bungee, Impact, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('AKTIF HARI INI', 797, 73);
+
+    var gPhoto = ctx.createLinearGradient(46, 145, 46, 365);
+    gPhoto.addColorStop(0, '#1a235e');
+    gPhoto.addColorStop(1, '#3d2b73');
+    ctx.fillStyle = gPhoto;
+    ctx.beginPath();
+    ctx.roundRect(46, 145, 220, 220, 26);
+    ctx.fill();
+    ctx.lineWidth = 7; ctx.strokeStyle = '#1b1226'; ctx.stroke();
+
+    ctx.save();
+    ctx.translate(156, 255);
+    ctx.strokeStyle = '#ffd026'; ctx.lineWidth = 4; ctx.setLineDash([8, 8]);
+    ctx.beginPath(); ctx.arc(0, 0, 82, 0, 6.283); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#e3242b'; ctx.strokeStyle = '#1b1226'; ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(-72, 34); ctx.lineTo(-72, 6); ctx.quadraticCurveTo(-72, -12, -46, -14);
+    ctx.lineTo(-16, -18); ctx.quadraticCurveTo(2, -46, 38, -46); ctx.lineTo(54, -46);
+    ctx.quadraticCurveTo(72, -42, 76, -10); ctx.lineTo(84, -4); ctx.lineTo(84, 34); ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#ffffff'; ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(-12, -16); ctx.quadraticCurveTo(2, -38, 34, -38); ctx.lineTo(50, -38);
+    ctx.quadraticCurveTo(62, -34, 66, -16); ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#2b8cff';
+    ctx.beginPath(); ctx.arc(16, -25, 6.5, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.arc(42, -25, 6.5, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#1b1226';
+    ctx.beginPath(); ctx.arc(-38, 36, 20, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.arc(50, 36, 20, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#ffd026';
+    ctx.beginPath(); ctx.arc(-38, 36, 9, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.arc(50, 36, 9, 0, 6.283); ctx.fill();
+    ctx.font = '800 24px Bungee, Impact, sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('24', 6, 18);
+    ctx.restore();
+
+    var fields = [
+      ['NAMA PENGEMUDI', 'Devan Darren', 300, 175],
+      ['UMUR', '24 Tahun', 630, 175],
+      ['ARMADA', 'McQueen #24', 300, 285],
+      ['PENUMPANG', 'Coco & Belki', 630, 285]
+    ];
+    ctx.textAlign = 'left';
+    fields.forEach(function(f){
+      ctx.fillStyle = '#7a6885';
+      ctx.font = '800 17px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(f[0], f[2], f[3]);
+      ctx.fillStyle = '#1b1226';
+      ctx.font = '800 28px Bungee, Impact, sans-serif';
+      ctx.fillText(f[1], f[2], f[3] + 36);
+    });
+
+    ctx.fillStyle = '#f7f1e3';
+    ctx.beginPath();
+    ctx.roundRect(46, 395, 868, 225, 24);
+    ctx.fill();
+    ctx.save();
+    ctx.strokeStyle = '#8a7c96';
+    ctx.lineWidth = 5;
+    ctx.setLineDash([12, 10]);
+    ctx.stroke();
+    ctx.restore();
+
+    ctx.drawImage(sigc, 60, 405, 840, 205);
+
+    ctx.save();
+    ctx.translate(770, 560);
+    ctx.rotate(-11 * Math.PI / 180);
+    ctx.fillStyle = 'rgba(255,253,248,0.96)';
+    ctx.beginPath();
+    ctx.roundRect(-145, -34, 290, 68, 18);
+    ctx.fill();
+    ctx.lineWidth = 7; ctx.strokeStyle = '#e3242b'; ctx.stroke();
+    ctx.fillStyle = '#e3242b';
+    ctx.font = '800 24px Bungee, Impact, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('CILA APPROVED', 0, 9);
+    ctx.restore();
+
+    var link = document.createElement('a');
+    link.download = 'SIM-B24-Devan-Darren.png';
+    link.href = c.toDataURL('image/png');
+    link.click();
+    showToast('💾 Kartu SIM B-24 berhasil diunduh!');
+  }
+
+  $('dlSim').addEventListener('click', downloadSimCard);
+  $('toRoad').addEventListener('click', function(){
+    playVroom();
+    show('road');
+  });
+
+  /* ---------- 24 POS UCAPAN & IKON KOTA ---------- */
+  var STOPS = [
+    ["1. HEYYY WELKAM TO THE JOURNEYYY, HAPPY 24!! LET'S SEE, CHECK IT OUT!!", "selamat datang di perjalanan ke 24 kamu.\nsemoga tahun ke-24 ini isinya banyak hal baik, tawa yang gampang dateng, dan hati yang selalu tenang.\n\nyuk jalan pelan-pelan bareng, aku di sini nemenin kamu. aku temenin dari awal sampai akhir. pelan-pelan aja ya, nikmatin setiap momennya."],
+    ["2. untuk kesehatan kamu", "panjang umur, sehat-sehat terus ya. jangan sering kecapekan, jangan begadang terus. aku mau kamu sehat terus biar bisa ngejalanin semua hal yang kamu mau — dan biar kita masih bisa jalan bareng lama-lama hehe."],
+    ["3. untuk hari-hari berat kamu", "semoga kamu selalu dikasih kekuatan dan sabar yang luas tiap kali hari lagi berat. kalau lagi cape banget, nggak apa-apa berhenti sebentar buat narik napas — kamu nggak harus kuat sendirian terus, LOOK AT ME!! km punya akuu jadi berbagi ke aku yaa."],
+    ["4. untuk rezeki & usaha kamu", "semoga rezeki kamu dilancarin dari arah yang nggak disangka-sangka. semua kerja keras, waktu, dan tenaga yang udah kamu keluarin semoga dibales berkali-kali lipat."],
+    ["5. untuk mimpi-mimpi kamu", "semoga satu per satu hal yang diam-diam kamu doain mulai kejadian di umur 24 ini. dari yang kecil sampai yang paling gede, semoga semesta pelan-pelan bukain jalannya buat kamu."],
+    ["6. untuk ketenangan hati kamu", "semoga hal-hal yang bikin kepala kamu penuh pelan-pelan nemu jalan keluarnya. semoga hati kamu lebih sering ngerasa adem, cukup, dan nggak gampang cemas."],
+    ["7. untuk orang-orang di sekitar kamu", "semoga kamu selalu dikelilingi orang-orang yang tulus, baik, dan sayang sama kamu apa adanya. dijauhin dari orang-orang yang cuma bikin capek hati."],
+    ["8. untuk diri kamu sendiri", "makasih ya udah bertahan sejauh ini. kamu udah ngelewatin banyak hal sampe bisa berdiri di titik 24 ini, dan itu keren banget. jangan lupa bangga sama diri kamu sendiri."],
+    ["9. untuk hal-hal kecil yang bikin seneng", "semoga di umur 24 ini kamu makin sering ketemu hal-hal sederhana yang bikin kamu senyum — kopi enak, tidur nyenyak, lagu pas di jalan, sama kabar baik yang tiba-tiba dateng."],
+    ["10. untuk keberanian kamu", "semoga kamu selalu punya berani buat nyoba hal baru, berani milih yang terbaik buat diri kamu, dan berani ninggalin apa pun yang cuma bikin kamu jalan di tempat."],
+    ["11. untuk waktu istirahat kamu", "di antara sibuknya kamu, semoga kamu selalu sempetin waktu buat diri sendiri. main, istirahat, ketawa — jangan lupa kalau kamu juga butuh dirawat, bukan cuma terus-terusan ngerawat dan mikirin hal lain."],
+    ["12. untuk rencana-rencana kita", "semoga nanti kita punya banyak waktu buat ketemu, cerita, dan ngabisin hari bareng. entah cuma duduk ngobrol biasa atau jalan jauh, semoga selalu ada ruang buat kita."],
+    ["13. untuk cara kamu selalu berusaha", "aku selalu kagum sama cara kamu jalanin hari-hari kamu. di umur 24 ini, semoga semua proses yang lagi kamu bangun pelan-pelan kelihatan hasilnya dan bikin kamu lega."],
+    ["14. tengah jalan — berhenti sebentar ya", "udah setengah jalan nih, kamu pantes banget dapet banyak kebahagiaan di umur 24 ini, lebih dari yang pernah kamu bayangin.\n\nsemoga tahun ke-24 ini lebih lembut sama kamu. semoga lebih banyak ketawa daripada mikir berat, lebih banyak kabar baik daripada cemas.\n\njangan lupa mam mie lodoh, yupi, geprek, es teh ijo haha — jaga kesehatan dan kesenangan kamu juga."],
+    ["15. untuk hari-hari ke depan", "semoga setiap pagi kamu bangun dengan rasa cukup dan semangat baru. kalau pun ada hari yang nggak sesuai rencana, semoga kamu selalu bisa ngelewatinnya dengan kepala dingin."],
+    ["16. untuk setiap langkah baru kamu", "apa pun keputusan besar atau kecil yang bakal kamu ambil di tahun ini, semoga selalu diarahkan ke tempat terbaik dan paling tepat buat kamu."],
+    ["17. untuk hal-hal yang belum selesai", "hal-hal yang kemarin sempet ketunda atau belum kesampean, semoga di umur 24 ini dikasih waktu dan kesempatan yang lebih pas buat diwujudin."],
+    ["18. untuk sabar dan ikhlas kamu", "semoga hal-hal yang nggak bisa kamu kontrol nggak bikin kamu nyalahin diri sendiri. yang baik semoga mendekat, yang kurang baik semoga dijauhin pelan-pelan."],
+    ["19. untuk tawa kamu", "jangan pernah kehilangan alasan buat ketawa lepas ya. karena tiap kamu seneng, rasanya suasana di sekitar kamu juga ikut hangat."],
+    ["20. untuk kamu di mata aku", "makasih udah jadi orang yang baik, hangat, dan selalu bikin hari-hari terasa lebih ringan. semoga kebaikan yang sering kamu kasih ke orang lain balik lagi ke kamu berkali-kali lipat."],
+    ["21. untuk tahun yang baru dimulai hari ini", "umur 24 bukan tentang harus langsung jadi paling hebat, tapi tentang terus tumbuh tanpa kehilangan diri kamu sendiri. pelan-pelan aja, semua ada waktunya."],
+    ["22. hampir sampai ujung jalan", "makasih udah mau nemenin sampe pos ke-22 ini. aku harap setiap doa di tiap pos tadi beneran nyampe dan peluk kamu di sepanjang tahun ini."],
+    ["23. satu langkah lagi menuju 24", "take a breath, senyuuum. semua hal baik lagi nungguin kamu di depan sana, dan kamu udah siap banget buat ngejemput semuanya."],
+    ["24. selamat 24 tahun, kamu", "selamat ulang tahun yang ke-24. semoga panjang umur, sehat selalu, bahagia terus, dan semua doa baik kamu dijabah satu per satu. aku seneng banget bisa ngerayain hari ini bareng kamu."]
+  ];
+
+  var LMNAMES = [
+    'Edinburgh', 'London', 'Paris', 'Roma',
+    'Amsterdam', 'Zurich', 'Wina', 'Praha',
+    'Madrid', 'Lisbon', 'Athena', 'Istanbul',
+    'Tokyo', 'Kyoto', 'Seoul', 'Taipei',
+    'Singapura', 'Bangkok', 'Sydney', 'Melbourne',
+    'Auckland', 'New York', 'Toronto', 'Jakarta'
+  ];
+
+  var pos = 0, moving = false, prog = 1, lastT = 0;
+  var steer = 0, steerTarget = 0, carOffset = 0, wheelAngle = 0, roadScroll = 0;
+  var pov = $('pov'), povc = $('povc'), pctx = povc.getContext('2d');
+  var chip = $('chip'), hudN = $('hudN'), hudPlace = $('hudPlace'), goBtn = $('go');
+  var dotsEl = $('dots'), goRow = $('goRow'), endRow = $('endRow');
+  var modal = $('modal'), popPos = $('popPos'), popLoc = $('popLoc'), popTitle = $('popTitle'), popText = $('popText');
+  var popNextBtn = $('popNextBtn'), popCloseBtn = $('popCloseBtn');
+
+  function renderDots(){
+    dotsEl.innerHTML = '';
+    for (var i = 1; i <= 24; i++){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dot' + (i < pos ? ' done' : '') + (i === pos ? ' now' : '');
+      b.textContent = i;
+      b.setAttribute('aria-label', 'Pos ' + i);
+      if (i > pos) b.disabled = true;
+      b.dataset.n = i;
+      dotsEl.appendChild(b);
+    }
+  }
+
+  function setGoLabel(){
+    if (pos < 24){
+      goBtn.textContent = moving ? 'melaju ke Pos ' + (pos + 1) + '...' : 'lesgaaw ke Pos ' + (pos + 1);
+      goBtn.disabled = moving;
+    } else {
+      goRow.hidden = true; endRow.hidden = false;
+    }
+  }
+
+  function openPopup(n){
+    var s = STOPS[n-1];
+    popPos.textContent = 'POS ' + n + ' / 24';
+    popLoc.textContent = 'POS ' + n + ' - ' + LMNAMES[(n-1)%LMNAMES.length];
+    popTitle.textContent = s[0];
+    popText.textContent = s[1];
+    if (n < 24){
+      popNextBtn.textContent = (n === pos) ? 'lanjut ke pos ' + (n + 1) : 'Tutup Pop-up';
+    } else {
+      popNextBtn.textContent = '🎂 ur cake';
+    }
+    modal.hidden = false;
+    modal.dataset.viewing = n;
+  }
+
+  function closePopup(){
+    modal.hidden = true;
+  }
+
+  popCloseBtn.addEventListener('click', closePopup);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closePopup();
+  });
+  popNextBtn.addEventListener('click', function(){
+    var viewing = +(modal.dataset.viewing || pos);
+    closePopup();
+    if (viewing >= 24 && pos >= 24){
+      resetCake();
+      show('cake');
+    } else if (viewing === pos && pos < 24){
+      driveNext();
+    }
+  });
+
+  function arrive(){
+    moving = false; prog = 1; pos++;
+    hudN.textContent = pos;
+    var lm = LMNAMES[(pos - 1) % LMNAMES.length];
+    hudPlace.textContent = lm;
+    chip.textContent = 'POS ' + pos + ' • ' + lm;
+    renderDots(); setGoLabel();
+    playHonk();
+    openPopup(pos);
+    if (pos === 24) party();
+  }
+
+  function driveNext(){
+    if (moving || pos >= 24) return;
+    closePopup();
+    playVroom();
+    if (RM){ arrive(); return; }
+    moving = true; prog = 0; setGoLabel();
+    var nextLm = LMNAMES[pos % LMNAMES.length];
+    chip.textContent = 'Menuju ' + nextLm + '...';
+  }
+
+  function resetRoad(){
+    pos = 0; moving = false; prog = 1; steer = 0; steerTarget = 0; carOffset = 0;
+    closePopup();
+    hudN.textContent = '0';
+    hudPlace.textContent = 'Monas • Jakarta';
+    chip.textContent = 'start';
+    goRow.hidden = false; endRow.hidden = true;
+    renderDots(); setGoLabel();
+  }
+
+  goBtn.addEventListener('click', driveNext);
+  $('btnHonk').addEventListener('click', function(){
+    playHonk();
+    showToast('TIN TIN! AWAAS ADA DEVAN LEWAAAT! 🚗💨');
+  });
+  dotsEl.addEventListener('click', function(e){
+    var n = +e.target.dataset.n;
+    if (n && n <= pos && !moving){
+      openPopup(n);
+    }
+  });
+
+  /* ---------- KONTROL KEMUDI INTERAKTIF ---------- */
+  var dragging = false, dragX = 0;
+  pov.addEventListener('pointerdown', function(e){
+    if (e.target.closest('button')) return;
+    dragging = true; dragX = e.clientX; pov.setPointerCapture(e.pointerId);
+  });
+  pov.addEventListener('pointermove', function(e){
+    if (!dragging) return;
+    steerTarget = Math.max(-1, Math.min(1, (e.clientX - dragX) / 85));
+  });
+  function endDrag(){ dragging = false; steerTarget = 0; }
+  pov.addEventListener('pointerup', endDrag);
+  pov.addEventListener('pointercancel', endDrag);
+
+  window.addEventListener('keydown', function(e){
+    if (current !== 'road') return;
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') steerTarget = -1;
+    else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') steerTarget = 1;
+    else if ((e.key === ' ' || e.key === 'Enter') && modal.hidden && document.activeElement.tagName !== 'BUTTON'){
+      e.preventDefault(); driveNext();
+    }
+  });
+  window.addEventListener('keyup', function(e){
+    if (['ArrowLeft','ArrowRight','a','A','d','D'].indexOf(e.key) > -1) steerTarget = 0;
+  });
+
+  function sizePov(){
+    var dpr = Math.min(devicePixelRatio || 1, 2);
+    var r = pov.getBoundingClientRect();
+    if (!r.width) return;
+    povc.width = r.width * dpr;
+    povc.height = r.height * dpr;
+    pctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  /* ---------- MENGGAMBAR LANDMARK DUNIA & JALAN MALAM ---------- */
+  function drawLandmark(ctx, idx, x, y, sc){
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(sc, sc);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#1b1226';
+
+    var type = idx % 8;
+    if (type === 0){
+      ctx.fillStyle = '#f5f1e6';
+      ctx.beginPath(); ctx.moveTo(-24, 0); ctx.lineTo(-18, -14); ctx.lineTo(18, -14); ctx.lineTo(24, 0); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-7, -14); ctx.lineTo(-4, -95); ctx.lineTo(4, -95); ctx.lineTo(7, -14); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#ffd026';
+      ctx.beginPath(); ctx.moveTo(-11, -95); ctx.lineTo(11, -95); ctx.lineTo(7, -89); ctx.lineTo(-7, -89); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, -104, 6, 0, 6.283); ctx.fill(); ctx.stroke();
+    } else if (type === 1){
+      ctx.fillStyle = '#38e1ff';
+      ctx.beginPath(); ctx.arc(0, -68, 36, 0, 6.283); ctx.lineWidth = 5; ctx.strokeStyle = '#ffd026'; ctx.stroke();
+      ctx.lineWidth = 3; ctx.strokeStyle = '#1b1226';
+      ctx.fillStyle = '#e3242b';
+      ctx.beginPath(); ctx.moveTo(-22, 0); ctx.lineTo(0, -68); ctx.lineTo(22, 0); ctx.stroke();
+      ctx.fillRect(-26, -6, 52, 8); ctx.strokeRect(-26, -6, 52, 8);
+    } else if (type === 2){
+      ctx.fillStyle = '#ffd026';
+      ctx.beginPath(); ctx.moveTo(-28, 0); ctx.lineTo(-10, -45); ctx.lineTo(-4, -105); ctx.lineTo(4, -105); ctx.lineTo(10, -45); ctx.lineTo(28, 0);
+      ctx.lineTo(16, 0); ctx.lineTo(0, -32); ctx.lineTo(-16, 0); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#e3242b'; ctx.fillRect(-14, -46, 28, 6);
+    } else if (type === 3){
+      ctx.fillStyle = '#f2d399';
+      ctx.fillRect(-38, -52, 76, 52); ctx.strokeRect(-38, -52, 76, 52);
+      ctx.fillStyle = '#262335';
+      for (var c = -26; c <= 26; c += 17){
+        ctx.fillRect(c - 4, -42, 8, 13);
+        ctx.fillRect(c - 4, -22, 8, 13);
+      }
+    } else if (type === 4){
+      ctx.fillStyle = '#e3242b';
+      ctx.fillRect(-34, -82, 8, 82); ctx.strokeRect(-34, -82, 8, 82);
+      ctx.fillRect(26, -82, 8, 82); ctx.strokeRect(26, -82, 8, 82);
+      ctx.fillRect(-46, -88, 92, 11); ctx.strokeRect(-46, -88, 92, 11);
+      ctx.fillRect(-38, -68, 76, 8); ctx.strokeRect(-38, -68, 76, 8);
+    } else if (type === 5){
+      ctx.fillStyle = '#e8c37d';
+      ctx.fillRect(-16, -96, 32, 96); ctx.strokeRect(-16, -96, 32, 96);
+      ctx.beginPath(); ctx.moveTo(-18, -96); ctx.lineTo(0, -118); ctx.lineTo(18, -96); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#fffdf8';
+      ctx.beginPath(); ctx.arc(0, -76, 11, 0, 6.283); ctx.fill(); ctx.stroke();
+    } else if (type === 6){
+      ctx.fillStyle = '#fffdf8';
+      ctx.beginPath(); ctx.arc(-18, 0, 26, Math.PI, 0); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(14, 0, 32, Math.PI, 0); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(34, 0, 20, Math.PI, 0); ctx.fill(); ctx.stroke();
+    } else {
+      ctx.fillStyle = '#38e1ff';
+      ctx.beginPath(); ctx.arc(0, -74, 24, 0, 6.283); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#fffdf8';
+      ctx.fillRect(-14, -50, 28, 50); ctx.strokeRect(-14, -50, 28, 50);
+      ctx.fillStyle = '#ffd026'; ctx.fillRect(-8, -40, 16, 8);
+    }
+
+    ctx.fillStyle = '#e3242b';
+    ctx.beginPath(); ctx.roundRect(-42, 4, 84, 20, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#ffd026';
+    ctx.font = '800 10px "Plus Jakarta Sans",sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(LMNAMES[idx % LMNAMES.length].toUpperCase(), 0, 17);
+    ctx.restore();
+  }
+
+  function drawPov(){
+    var w = povc.clientWidth, h = povc.clientHeight;
+    if (!w || !h) return;
+    var hy = h * 0.44;
+    var speed = moving ? 1 : 0.14;
+    steer += (steerTarget - steer) * 0.14;
+    carOffset = Math.max(-75, Math.min(75, carOffset + steer * 3.4));
+    roadScroll = (roadScroll + speed * 5.2) % 60;
+    wheelAngle += speed * 0.25;
+
+    var sky = pctx.createLinearGradient(0, 0, 0, hy);
+    sky.addColorStop(0, '#070b24');
+    sky.addColorStop(0.55, '#191f5c');
+    sky.addColorStop(1, '#472a73');
+    pctx.fillStyle = sky;
+    pctx.fillRect(0, 0, w, hy + 2);
+
+    var stars = [[.12,.14],[.24,.28],[.38,.11],[.53,.24],[.68,.13],[.82,.26],[.91,.15],[.17,.36],[.76,.35]];
+    stars.forEach(function(st, i){
+      pctx.fillStyle = i % 3 === 0 ? '#ffd026' : (i % 2 === 0 ? '#38e1ff' : '#ffffff');
+      pctx.beginPath(); pctx.arc(w * st[0], hy * st[1], i % 3 === 0 ? 2.2 : 1.5, 0, 6.283); pctx.fill();
+    });
+
+    pctx.fillStyle = '#ffd026';
+    pctx.beginPath(); pctx.arc(w * 0.84, hy * 0.26, 16, 0, 6.283); pctx.fill();
+    pctx.fillStyle = '#14194a';
+    pctx.beginPath(); pctx.arc(w * 0.84 + 6, hy * 0.26 - 3, 14, 0, 6.283); pctx.fill();
+
+    var shift = -carOffset * 0.35;
+    var blds = [
+      [-10, 46, 36, '#38e1ff'], [30, 68, 42, '#ff5c93'], [78, 52, 34, '#ffd026'],
+      [118, 76, 46, '#38e1ff'], [170, 58, 38, '#ff5c93'], [216, 82, 44, '#ffd026'],
+      [268, 60, 40, '#38e1ff'], [315, 72, 46, '#ff5c93'], [368, 50, 38, '#ffd026'],
+      [412, 66, 42, '#38e1ff']
+    ];
+    blds.forEach(function(b){
+      var bx = b[0] + shift;
+      pctx.fillStyle = '#10143b';
+      pctx.fillRect(bx, hy - b[1], b[2], b[1]);
+      pctx.strokeStyle = b[3];
+      pctx.lineWidth = 1.5;
+      pctx.strokeRect(bx, hy - b[1], b[2], b[1]);
+      pctx.fillStyle = b[3];
+      for (var wy = hy - b[1] + 8; wy < hy - 8; wy += 11){
+        for (var wx = bx + 6; wx < bx + b[2] - 8; wx += 10){
+          pctx.fillRect(wx, wy, 4, 5);
+        }
+      }
+    });
+
+    pctx.fillStyle = '#261d45';
+    pctx.fillRect(0, hy, w, h - hy);
+
+    var vpX = w * 0.5 - carOffset * 0.45;
+    pctx.fillStyle = '#232033';
+    pctx.beginPath();
+    pctx.moveTo(vpX - 30, hy); pctx.lineTo(vpX + 30, hy);
+    pctx.lineTo(w * 0.94, h); pctx.lineTo(w * 0.06, h);
+    pctx.closePath(); pctx.fill();
+
+    for (var k = 0; k < 10; k++){
+      var t0 = ((k * 60 + roadScroll) % 600) / 600;
+      var t1 = Math.min(1, t0 + 0.05);
+      var y0 = hy + (h - hy) * (t0 * t0);
+      var y1 = hy + (h - hy) * (t1 * t1);
+      var lx0 = vpX - (vpX - w * 0.06) * (t0 * t0);
+      var lx1 = vpX - (vpX - w * 0.06) * (t1 * t1);
+      var rx0 = vpX + (w * 0.94 - vpX) * (t0 * t0);
+      var rx1 = vpX + (w * 0.94 - vpX) * (t1 * t1);
+      pctx.strokeStyle = k % 2 === 0 ? '#e3242b' : '#ffffff';
+      pctx.lineWidth = 4 + t0 * 5;
+      pctx.beginPath(); pctx.moveTo(lx0, y0); pctx.lineTo(lx1, y1); pctx.stroke();
+      pctx.beginPath(); pctx.moveTo(rx0, y0); pctx.lineTo(rx1, y1); pctx.stroke();
+    }
+
+    pctx.strokeStyle = '#ffd026';
+    pctx.lineCap = 'round';
+    for (var d = 0; d < 7; d++){
+      var td0 = ((d * 85 + roadScroll * 1.4) % 595) / 595;
+      var td1 = Math.min(1, td0 + 0.07);
+      var dy0 = hy + (h - hy) * (td0 * td0);
+      var dy1 = hy + (h - hy) * (td1 * td1);
+      var dx0 = vpX + (w * 0.5 - vpX) * (td0 * td0);
+      var dx1 = vpX + (w * 0.5 - vpX) * (td1 * td1);
+      pctx.lineWidth = 2 + td0 * 7;
+      pctx.beginPath(); pctx.moveTo(dx0, dy0); pctx.lineTo(dx1, dy1); pctx.stroke();
+    }
+
+    var tStop = moving ? prog : 1;
+    var sc = 0.24 + 0.72 * tStop;
+    var sy = hy + 12 + (h * 0.24) * tStop;
+    var sx = vpX + 52 + 78 * tStop;
+    var targetIdx = moving ? pos : Math.max(0, pos - 1);
+    drawLandmark(pctx, targetIdx, sx, sy, sc);
+
+    var signT = moving ? prog : 0.94;
+    var signY = hy + 14 + (h * 0.22) * signT;
+    var signX = vpX - 48 - 76 * signT;
+    var signSc = 0.3 + 0.65 * signT;
+    pctx.save();
+    pctx.translate(signX, signY);
+    pctx.scale(signSc, signSc);
+    pctx.fillStyle = '#5e506b'; pctx.fillRect(-3, 0, 6, 42);
+    pctx.fillStyle = '#ffd026'; pctx.strokeStyle = '#1b1226'; pctx.lineWidth = 3;
+    pctx.beginPath(); pctx.roundRect(-28, -32, 56, 32, 9); pctx.fill(); pctx.stroke();
+    pctx.fillStyle = '#e3242b'; pctx.font = '800 14px Bungee,Impact,sans-serif'; pctx.textAlign = 'center';
+    var signNum = moving ? (pos + 1) : Math.max(1, pos);
+    pctx.fillText('POS ' + signNum, 0, -11);
+    pctx.restore();
+
+    var dashY = h * 0.75;
+    pctx.fillStyle = '#1d162b';
+    pctx.beginPath();
+    pctx.moveTo(0, dashY + 12);
+    pctx.quadraticCurveTo(w * 0.5, dashY - 14, w, dashY + 12);
+    pctx.lineTo(w, h); pctx.lineTo(0, h);
+    pctx.closePath(); pctx.fill();
+    pctx.strokeStyle = '#e3242b'; pctx.lineWidth = 4; pctx.stroke();
+
+    pctx.save();
+    pctx.translate(w * 0.5, dashY + 2);
+    pctx.fillStyle = '#e3242b'; pctx.strokeStyle = '#1b1226'; pctx.lineWidth = 2.5;
+    pctx.beginPath(); pctx.roundRect(-24, -10, 48, 20, 10); pctx.fill(); pctx.stroke();
+    pctx.fillStyle = '#ffd026'; pctx.font = '800 12px Bungee,Impact,sans-serif'; pctx.textAlign = 'center';
+    pctx.fillText('#24', 0, 5);
+    pctx.restore();
+
+    var swX = w * 0.5 + carOffset * 0.25, swY = h * 0.90;
+    pctx.save();
+    pctx.translate(swX, swY);
+    pctx.rotate(steer * 0.55);
+    pctx.strokeStyle = '#1b1226'; pctx.lineWidth = 11;
+    pctx.beginPath(); pctx.arc(0, 0, 34, 0, 6.283); pctx.stroke();
+    pctx.strokeStyle = '#e3242b'; pctx.lineWidth = 6;
+    pctx.beginPath(); pctx.arc(0, 0, 34, 0, 6.283); pctx.stroke();
+    pctx.strokeStyle = '#1b1226'; pctx.lineWidth = 6;
+    pctx.beginPath(); pctx.moveTo(-30, 0); pctx.lineTo(30, 0); pctx.moveTo(0, 0); pctx.lineTo(0, 30); pctx.stroke();
+    pctx.fillStyle = '#ffd026'; pctx.beginPath(); pctx.arc(0, 0, 11, 0, 6.283); pctx.fill(); pctx.stroke();
+    pctx.restore();
+  }
+
+  var loopId = 0;
+  function roadTick(t){
+    if (current !== 'road'){ loopId = 0; return; }
+    var dt = Math.min(.05, (t - (lastT || t)) / 1000); lastT = t;
+    if (moving){
+      prog += dt / 1.35;
+      if (prog >= 1) arrive();
+    }
+    drawPov();
+    loopId = requestAnimationFrame(roadTick);
+  }
+  function startLoop(){ if (!loopId){ lastT = 0; loopId = requestAnimationFrame(roadTick); } }
+  function stopLoop(){ if (loopId){ cancelAnimationFrame(loopId); loopId = 0; } }
+
+  /* ---------- KONFETI ---------- */
+  var cv = $('fx'), ctx = cv.getContext('2d'), parts = [], raf = 0;
+  var COLS = ['#e3242b','#ffd026','#38e1ff','#1ed760','#ff5c93','#ffffff'];
+  function sizeCv(){
+    var dpr = Math.min(devicePixelRatio || 1, 2);
+    cv.width = innerWidth * dpr; cv.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function addPart(x, y, vx, vy, g, life){
+    parts.push({ x:x, y:y, vx:vx, vy:vy, g:g, life:life, max:life,
+      w:6+Math.random()*6, h:4+Math.random()*4, a:Math.random()*6.28, va:(Math.random()-.5)*.25,
+      c:COLS[Math.random()*COLS.length|0] });
+  }
+  function tick(){
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (var i = parts.length - 1; i >= 0; i--){
+      var p = parts[i]; p.x += p.vx; p.y += p.vy; p.vy += p.g; p.a += p.va; p.life--;
+      if (p.life <= 0){ parts.splice(i, 1); continue; }
+      ctx.save(); ctx.globalAlpha = Math.min(1, p.life / (p.max * .35));
+      ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = p.c;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h); ctx.restore();
+    }
+    raf = parts.length ? requestAnimationFrame(tick) : 0;
+  }
+  function burstAll(){
+    for (var i = 0; i < 65; i++){
+      var an = -Math.PI + Math.random()*Math.PI, sp = 5 + Math.random()*8;
+      addPart(innerWidth*(.18+Math.random()*.64), innerHeight*.52, Math.cos(an)*sp, Math.sin(an)*sp - 4, .24, 90);
+    }
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+  function party(){
+    if (RM) return;
+    sizeCv(); burstAll();
+    setTimeout(burstAll, 550);
+  }
+
+  window.addEventListener('resize', function(){
+    if (current === 'license') sizeSig();
+    if (current === 'road') sizePov();
+    if (parts.length) sizeCv();
+  });
+
+  $('restart').addEventListener('click', resetRoad);
+  $('toFinal').addEventListener('click', function(){ resetCake(); show('cake'); });
+  $('back').addEventListener('click', function(){ show('road'); });
+  $('restart2').addEventListener('click', function(){ show('road'); resetRoad(); });
+
+  renderDots(); setGoLabel();
+})();
+</script>
+</body>
+</html>
